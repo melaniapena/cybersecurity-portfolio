@@ -2,14 +2,17 @@
 
 Welcome! This repository showcases hands-on incident response case studies, network packet forensics, threat intelligence research, and standalone Python security utilities developed alongside my accelerated **M.S. in Cybercrime and Investigations** (Expected May 2028) and **B.S. in Cybercrime & Homeland Security** (Computer Science Minor) at **The University of Scranton**.
 
+
 ## Featured Projects
 
 | Domain | Project | Core Tools & Frameworks | Deliverable |
 | :--- | :--- | :--- | :--- |
-| **DFIR / Incident Response** | [Ransomware Incident Analysis & Executive Briefing](./01-incident-response) | MITRE ATT&CK, NIST CSF 2.0, VPN/Auth Logs | Full technical case study & non-technical leadership briefing |
-| **Network Forensics** | [Multi-Stage Network Intrusion & PCAP Triage](./02-network-pcap-analysis) | Wireshark, ARP/ICMP/HTTP Analysis | PCAP investigation write-up & structured IoC detection table |
-| **Threat Intelligence** | [Threat Actor Infrastructure & OSINT Profiling](./03-threat-intelligence-osint) | Malpedia, CentralOps, Carrot2, Passive DNS | Threat intelligence brief & infrastructure pivot summary |
-| **SOC Automation** | [Standalone Python Triage & IoC Utilities](./04-python-soc-tools) | Python (Standard Library / Scapy) | Offline IoC extractor/defanger & PCAP triage scripts |
+| **DFIR / Incident Response** | [Simulated Lazarus Group Digital Forensics Investigation](./01-incident-response) | FTK Imager, Autopsy, MITRE ATT&CK, NIST CSF 2.0 | Forensic investigation report, BLUF executive summary & structured IoC dataset |
+| **Network Forensics** | [ARP Broadcast Storm & Suspected Multi-Subnet Spoofing](./02-network-pcap-analysis) | Wireshark, Ethernet II, ARP Analysis | Packet-level investigation report, network IoCs & mitigation recommendations |
+| **Threat Intelligence** | [APT Threat Actor Profiling & OSINT Analysis](./03-threat-intelligence-osint) | Malpedia, Carrot2, Cyber Kill Chain | Comparative threat intelligence brief, OSINT search analysis & structured APT profiles |
+| **SOC Automation** | [Offline Python IoC Extractor & Defanger](./04-python-soc-tools) | Python 3, Regular Expressions, CSV, JSON | Standalone command-line utility for observable extraction, defanging & structured exports |
+
+
 
 ## Core Competencies
 * **Incident Analysis & Reporting:** Translating raw technical telemetry (PCAPs, email headers, authentication logs) into structured Indicators of Compromise (IoCs) and executive-ready remediation plans.
