@@ -62,17 +62,99 @@ Search engine results were manually evaluated for relevance before being incorpo
 
 ---
 
-## 3. OSINT Collection & Search Disambiguation Analysis (`Carrot2`)
 
-A critical operational challenge in open-source threat intelligence is **entity collision**—when threat actor aliases overlap with high-volume public topics:
+## 3. Threat Actor Profiling — Malpedia
 
-1. **Disambiguating `ProjectSauron`:**
-   * **Initial Query:** `ProjectSauron` returned **41 clustered documents** across primary thematic nodes: `Project` (16), `Malware` (4), `Analysis` (2), `Attack` (2), and `Targeting` (2).
-   * **Noise Filtering:** Unrelated clusters (`Dark Lord Sauron`, `Middle-earth`) were filtered out to isolate academic threat research (*Taylor et al., 2019, Handbook of Big Data and IoT Security*), which detailed ProjectSauron's targeting of IoT and big-data systems alongside peers such as `NetTraveler` and `Transparent Tribe`.
+### 3.1 Collection Objective
 
-2. **Disambiguating `Longhorn`:**
-   * **Initial Query:** Searching `Longhorn APT` produced **30 results** dominated by non-cyber clusters (collegiate athletics, cattle, and universities)[cite: 10].
-   * **Refined Query:** Pivoting to `"longhorn cyber espionage warfare"` narrowed the corpus to **3 high-signal documents**, directly surfacing public reporting on the **Vault 7** disclosures—corroborating Malpedia's linkage between Longhorn's `Lambert` / `Hive` toolsets (`elf.vault8_hive`, `win.unidentified_020_cia_vault7`) and disclosed surveillance frameworks.
+Malpedia, a publicly accessible malware and threat intelligence knowledge base maintained by Fraunhofer FKIE, was used to research two advanced persistent threat actors: ProjectSauron and Longhorn.
+The objective was to identify documented threat actor aliases, associated malware families, reported activities, and available attribution information.
+
+### 3.2 Threat Actor Profile: ProjectSauron
+
+| Intelligence Field | Collected Information |
+| :--- | :--- |
+| **Primary Actor Name** | ProjectSauron |
+| **Known Aliases** | Strider, Sauron |
+| **Threat Classification** | Advanced Persistent Threat (APT) |
+| **Reported Motivation** | Cyberespionage |
+| **Associated Malware** | Remsec |
+| **Malpedia Malware Identifier** | `win.remsec_strider` |
+| **Country Attribution** | Not explicitly listed in the examined Malpedia profile |
+| **Collection Source** | Malpedia |
+| **Collection Date** | November 16, 2026 |
+
+#### Intelligence Analysis
+
+ProjectSauron is a documented advanced persistent threat associated with cyberespionage operations involving customized malware and the collection of sensitive information.
+The association with Remsec provides a starting point for additional malware research, threat intelligence correlation, and defensive detection development.
+The examined Malpedia profile did not explicitly identify a country of origin. Therefore, this investigation does not independently assign ProjectSauron to a specific nation-state.
+
+### 3.3 Threat Actor Profile: Longhorn
+
+| Intelligence Field | Collected Information |
+| :--- | :--- |
+| **Primary Actor Name** | Longhorn |
+| **Known Aliases** | APT-C-39, Lamberts, PLATINUM TERMINAL |
+| **Threat Classification** | Advanced Persistent Threat (APT) |
+| **Reported Motivation** | Cyberespionage |
+| **Reported Activity** | Active since at least 2011 |
+| **Published Country Association** | United States |
+| **Reported Techniques** | Backdoor Trojans and exploitation of zero-day vulnerabilities |
+| **Collection Source** | Malpedia |
+| **Collection Date** | November 16, 2026 |
+
+#### Associated Malware Families
+
+| Malpedia Identifier | Reported Association |
+| :--- | :--- |
+| `elf.vault8_hive` | Hive-related malware |
+| `osx.lambert` | Lambert malware associated with macOS |
+| `win.lambert` | Lambert malware associated with Windows |
+| `win.unidentified_020_cia_vault7` | Malware associated with Vault 7 disclosures |
+
+#### Reported Targeted Sectors
+
+* Government organizations
+* Financial services
+* Telecommunications
+* Energy
+* Aerospace
+* Information technology
+
+#### Intelligence Analysis
+
+Malpedia describes Longhorn as a cyberespionage actor associated with sophisticated malware, backdoor capabilities, and the exploitation of zero-day vulnerabilities.
+The examined actor profile displayed a United States flag and documented associations between certain tools and the Vault 7 disclosures.
+These associations provide relevant intelligence leads but do not independently establish government sponsorship, operator identity, or responsibility for individual cyber operations.
+
+### 3.4 Comparative Threat Actor Analysis
+
+| Intelligence Category | ProjectSauron | Longhorn |
+| :--- | :--- | :--- |
+| Reported Motivation | Cyberespionage | Cyberespionage |
+| Malware Associations | Remsec | Lambert, Hive, and Vault 7-associated malware |
+| Country Attribution | Not explicitly listed | Published United States association |
+| Reported Capabilities | Customized malware and covert intelligence collection | Backdoor Trojans and zero-day exploitation |
+| Intelligence Source | Malpedia | Malpedia |
+| Independent Attribution | Not established | Not established |
+
+Both threat actors demonstrate the importance of examining malware associations, published activity descriptions, and attribution limitations when developing cyber threat intelligence.
+Although the actors share a reported cyberespionage motivation, the available findings do not establish an operational relationship between them.
+
+### 3.5 Intelligence Confidence & Attribution Limitations
+
+| Intelligence Finding | Confidence Assessment | Justification |
+| :--- | :--- | :--- |
+| Documented actor names and aliases | High | Explicitly recorded in the examined Malpedia profiles |
+| Published malware associations | High | Documented in the examined intelligence source |
+| Reported cyberespionage motivation | Moderate | Based on published threat intelligence descriptions |
+| Longhorn country association | Moderate | Published attribution assessment without independent verification |
+| ProjectSauron country attribution | Undetermined | Not explicitly established by the examined profile |
+| Independent operator identification | Undetermined | Insufficient evidence |
+
+Confidence ratings reflect the strength of the available evidence for each specific finding rather than certainty regarding the identity or activities of the threat actors.
+Malpedia provides valuable intelligence for threat actor research, but its findings should be corroborated with additional technical reports, malware analysis, and independent intelligence sources before being used to make definitive attribution assessments.
 
 ---
 
