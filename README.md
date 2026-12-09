@@ -27,5 +27,23 @@ Welcome! This repository showcases hands-on incident response case studies, netw
 
 * **Cybersecurity Frameworks & Reporting:** Application of MITRE ATT&CK, NIST CSF 2.0, and the Cyber Kill Chain to security investigations, technical documentation, executive briefings, and remediation recommendations.
 
+
+
+
+## Technical Skills & Tools
+
+| Category | Technologies & Skills |
+| :--- | :--- |
+| **Digital Forensics** | FTK Imager, Autopsy, Forensic Artifact Analysis, Cryptographic Hash Verification |
+| **Network Security** | Wireshark, TCP/IP, ARP, ICMP, DNS, HTTP, Packet Analysis |
+| **Threat Intelligence & OSINT** | Malpedia, Carrot2, Threat Actor Profiling, Malware Research |
+| **Programming & Automation** | Python, Java, Regular Expressions (Regex), CSV, JSON |
+| **Security Operations** | IoC Extraction & Defanging, Incident Response, Threat Analysis |
+| **Security Frameworks** | MITRE ATT&CK, NIST CSF 2.0, Cyber Kill Chain |
+| **Artificial Intelligence** | Generative AI, Prompt Engineering, AI-Assisted Research & Data Analysis |
+| **Professional Skills** | Technical Documentation, Executive Briefings, Analytical Reasoning |
+| **Languages** | English, Spanish |
+
+
 ---
 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/melaniapena) | penamelania639@gmail.com
