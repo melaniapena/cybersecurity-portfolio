@@ -435,12 +435,63 @@ The methodologies demonstrated in this project are relevant to defensive cyberse
 
 ---
 
+## Supplemental Intelligence Source Verification
+
+As part of the final portfolio audit, additional
+intelligence sources were reviewed to corroborate
+reported threat actor associations, targeting patterns,
+and attribution assessments.
+
+### ProjectSauron
+
+Malpedia associates ProjectSauron with the Remsec
+malware family (`win.remsec_strider`).
+Kaspersky's published research identifies government,
+military, scientific research, telecommunications,
+and financial organizations among the actor's
+reported targets.
+The Council on Foreign Relations identifies the
+United States as a suspected state sponsor.
+This attribution remains a source-reported assessment
+rather than an independently established finding.
+The academic discussion of IoT and Big Data security
+provides additional defensive research context but
+does not independently establish historical targeting
+of those sectors.
+
+### Longhorn
+
+Malpedia documents Longhorn's reported aliases,
+targeting patterns, and associated malware families.
+The Council on Foreign Relations identifies the
+United States as a suspected state sponsor and
+documents associations between the actor's tools
+and the Vault 7 disclosures.
+These findings support the intelligence profiles
+maintained in the structured CTI dataset but do not
+constitute independent confirmation of attribution.
+
+### Analytical Limitations
+
+External source verification establishes that the
+reviewed associations are documented in published
+intelligence resources.
+It does not independently establish threat actor
+identity, state sponsorship, or the authenticity
+of every reported operational association.
+
+---
+
 ## 8. References & Technical Resources
 
 ### Threat Intelligence Sources
 
 * Fraunhofer FKIE. (n.d.). [Malpedia — Malware and Threat Actor Intelligence](https://malpedia.caad.fkie.fraunhofer.de/).
-* Fraunhofer FKIE. (n.d.). [Malpedia — Longhorn](https://malpedia.caad.fkie.fraunhofer.de/actor/longhorn).
+* Fraunhofer FKIE. (n.d.). [Malpedia — Longhorn Threat Actor Profile](https://malpedia.caad.fkie.fraunhofer.de/actor/longhorn).
+* Fraunhofer FKIE. (n.d.). [Malpedia — Remsec Malware Family](https://malpedia.caad.fkie.fraunhofer.de/details/win.remsec_strider).
+* Kaspersky Lab. (2016). [ProjectSauron: Top Level Cyber-Espionage Platform](https://securelist.com/faq-the-projectsauron-apt/75533/).
+* Council on Foreign Relations. (n.d.). [Project Sauron — Cyber Operations Tracker](https://www.cfr.org/cyber-operations/project-sauron).
+* Council on Foreign Relations. (n.d.). [Longhorn — Cyber Operations Tracker](https://www.cfr.org/cyber-operations/longhorn).
 
 ### OSINT Collection Tools
 
