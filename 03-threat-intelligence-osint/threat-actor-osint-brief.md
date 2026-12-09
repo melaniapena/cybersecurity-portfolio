@@ -1,5 +1,10 @@
 # Cyber Threat Intelligence (CTI) & OSINT Brief: APT Profiling (`ProjectSauron` & `Longhorn`)
 
+
+[← Back to Project Overview](./README.md) | [Portfolio Home](../README.md)
+
+---
+
 > **Scope & Methodology:** *This intelligence brief synthesizes open-source threat intelligence (OSINT) collected from **Fraunhofer FKIE Malpedia** and **Carrot2** search-results clustering to evaluate two advanced persistent threat (APT) actors, namely **ProjectSauron** and **Longhorn**, their associated malware families, query-disambiguation requirements, and Cyber Kill Chain defensive countermeasures.*
 
 ---
