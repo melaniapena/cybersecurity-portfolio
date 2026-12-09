@@ -73,7 +73,7 @@ The absence of observed ARP replies does not independently establish that no dev
 
 ![ARP Request Filtering](./evidence/03-arp-request-filter.png)
 
-*Figure 3. Wireshark display filter (`arp.opcode == 1`) confirming that all 622 captured packets (100%) were classified as ARP requests.*
+*Figure 2. Wireshark display filter (`arp.opcode == 1`) confirming that all 622 captured packets (100%) were classified as ARP requests.*
 
 **Evidence Limitation:** A separate screenshot of the ARP reply filter is unavailable. However, the retained request filter screenshot accounts for all 622 captured packets.
 
@@ -101,7 +101,7 @@ The individual frame does not independently establish spoofing. Its significance
 
 ![Frame 22 Deep Packet Inspection](./evidence/02-frame-inspection.png)
 
-*Figure 2. Expanded Ethernet II and ARP header inspection of Frame #22, displaying the observed source MAC address, broadcast destination, ARP request opcode, claimed sender IP address, and target IP address.*
+*Figure 3. Expanded Ethernet II and ARP header inspection of Frame #22, displaying the observed source MAC address, broadcast destination, ARP request opcode, claimed sender IP address, and target IP address.*
 
 
 ### Step 3: Sender IP Correlation & Suspicious ARP Activity
