@@ -3,6 +3,15 @@
 Welcome! This repository showcases hands-on incident response case studies, network packet forensics, threat intelligence research, and standalone Python security utilities developed alongside my accelerated **M.S. in Cybercrime and Investigations** (Expected May 2028) and **B.S. in Cybercrime & Homeland Security** (Computer Science Minor) at **The University of Scranton**.
 
 
+## About This Portfolio
+
+This portfolio showcases my practical experience in cybersecurity through academic investigations, simulated security incidents, and technical projects. Each project demonstrates the application of cybersecurity tools, analytical methodologies, and industry-recognized frameworks to realistic security scenarios.
+
+My work focuses on digital forensics, incident response, network security, cyber threat intelligence, and security automation, with an emphasis on evidence-based analysis, technical accuracy, and actionable security recommendations.
+
+All investigations are conducted within educational or authorized environments. Simulated findings are distinguished from independently verified evidence, and sensitive information is excluded from public documentation.
+
+
 ## Featured Projects
 
 | Domain | Project | Core Tools & Frameworks | Deliverable |
@@ -43,6 +52,29 @@ Welcome! This repository showcases hands-on incident response case studies, netw
 | **Artificial Intelligence** | Generative AI, Prompt Engineering, AI-Assisted Research & Data Analysis |
 | **Professional Skills** | Technical Documentation, Executive Briefings, Analytical Reasoning |
 | **Languages** | English, Spanish |
+
+
+
+## Certifications & Professional Development
+
+### Completed
+
+* **Google AI Professional Certificate** — Google
+* **CompTIA IT Fundamentals (ITF+)** — CompTIA
+* **Microsoft Office Specialist: Excel 2019 Associate** — Microsoft
+* **Microsoft Office Specialist: Outlook 2019 Associate** — Microsoft
+
+### In Progress
+
+* **CompTIA Security+** — Certification Preparation
+  * Security operations, threat management, security architecture, risk management, and incident response.
+
+* **Google Cybersecurity Professional Certificate** — Google
+  * Network security, Linux, SQL, Python, threat detection, and incident response.
+
+### Credential Documentation
+
+[View All Certificates & Professional Credentials](https://drive.google.com/drive/folders/1xZOObdN42F6lfbSVgKw6fT91a1GDPPeP?usp=sharing)
 
 
 ---
