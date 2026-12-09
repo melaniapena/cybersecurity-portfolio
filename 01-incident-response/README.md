@@ -5,6 +5,12 @@
 
 ---
 
+**Project Category:** Digital Forensics & Incident Response  
+**Focus Area:** Incident Investigation and Evidence Analysis  
+**Project Type:** Academic Cybersecurity Investigation  
+**Status:** Completed
+
+
 ## Featured Investigation: Simulated DPRK / Lazarus Group USB Media Analysis
 
 ### Project Overview
