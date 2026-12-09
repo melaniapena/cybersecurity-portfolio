@@ -1,0 +1,42 @@
+[
+  {
+    "indicator_type": "url",
+    "indicator_value": "https://update.example.com/gate/checkin.php?id=9941",
+    "defanged_value": "hxxps://update[.]example[.]com/gate/checkin[.]php?id=9941"
+  },
+  {
+    "indicator_type": "ipv4",
+    "indicator_value": "10.24.18.42",
+    "defanged_value": "10[.]24[.]18[.]42"
+  },
+  {
+    "indicator_type": "ipv4",
+    "indicator_value": "203.0.113.45",
+    "defanged_value": "203[.]0[.]113[.]45"
+  },
+  {
+    "indicator_type": "domain",
+    "indicator_value": "update.example.com",
+    "defanged_value": "update[.]example[.]com"
+  },
+  {
+    "indicator_type": "domain",
+    "indicator_value": "verify.example.org",
+    "defanged_value": "verify[.]example[.]org"
+  },
+  {
+    "indicator_type": "sha256",
+    "indicator_value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "defanged_value": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "indicator_type": "sha1",
+    "indicator_value": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+    "defanged_value": "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  },
+  {
+    "indicator_type": "md5",
+    "indicator_value": "d41d8cd98f00b204e9800998ecf8427e",
+    "defanged_value": "d41d8cd98f00b204e9800998ecf8427e"
+  }
+]
