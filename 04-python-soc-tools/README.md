@@ -1,6 +1,10 @@
 
 # 04 | Python SOC Tools & Security Automation
 
+[← Back to Cybersecurity Portfolio](../README.md)
+
+---
+
 ## Featured Tool: Offline IoC Extractor & Defanger
 
 ### Project Overview
