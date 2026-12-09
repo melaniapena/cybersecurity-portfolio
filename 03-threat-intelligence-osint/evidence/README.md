@@ -8,8 +8,17 @@
 
 ## Evidence Overview
 
-This directory contains supporting visual evidence from an academic cyber intelligence investigation conducted on November 16, 2026.
-The retained evidence demonstrates threat actor profiling, search query refinement, intelligence discovery, and cross-source intelligence correlation.
+This directory contains selected screenshots documenting
+open-source intelligence collection and threat actor
+research.
+
+The available screenshots support portions of the
+[Threat Actor Intelligence Brief](../threat-actor-osint-brief.md),
+including threat actor profiling and search result analysis.
+
+The visual evidence represents selected research activities
+rather than a complete record of all intelligence collection
+performed during the project.
 
 ## Evidence Index
 
