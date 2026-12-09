@@ -1,5 +1,6 @@
 # Cybersecurity Investigations & Operations Portfolio
 
+
 Welcome! This repository showcases hands-on incident response case studies, network packet forensics, threat intelligence research, and standalone Python security utilities developed alongside my accelerated **M.S. in Cybercrime and Investigations** (Expected May 2028) and **B.S. in Cybercrime & Homeland Security** (Computer Science Minor) at **The University of Scranton**.
 
 
@@ -22,6 +23,9 @@ All investigations are conducted within educational or authorized environments. 
 | **SOC Automation** | [Offline Python IoC Extractor & Defanger](./04-python-soc-tools) | Python 3, Regular Expressions, CSV, JSON | Standalone command-line utility for observable extraction, defanging & structured exports |
 
 
+## Repository Documentation
+
+- [Structured Data Documentation](DATA-DICTIONARY.md) — Dataset inventory, analytical confidence standards, data classification, and integrity guidelines.
 
 
 ## Core Competencies
