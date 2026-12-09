@@ -332,7 +332,93 @@ The investigation demonstrates the importance of combining targeted search queri
 
 ---
 
-## References
-* Fraunhofer FKIE. *Malpedia Threat Actor & Family Inventory: ProjectSauron (`win.remsec_strider`) & Longhorn (`APT-C-39`)*. https://malpedia.caad.fkie.fraunhofer.de/
-* Carrot2. *Search Results Clustering Engine*. https://search.carrot2.org/
-* Taylor, P. J., Dargahi, T., & Dehghantanha, A. (2019). *Analysis of APT Actors Targeting IoT and Big Data Systems: Shell_Crew, NetTraveler, ProjectSauron, CopyKittens, Volatile Cedar and Transparent Tribe as a Case Study*. In *Handbook of Big Data and IoT Security* (pp. 257–272). Springer. https://doi.org/10.1007/978-3-030-10543-3_11
+
+## 6. Consolidated Intelligence Findings
+
+### 6.1 Key Intelligence Findings
+
+| Finding ID | Intelligence Finding | Collection Source | Confidence |
+| :--- | :--- | :--- | :--- |
+| CTI-001 | ProjectSauron is associated with the Remsec malware family. | Malpedia | High |
+| CTI-002 | ProjectSauron is associated with documented cyberespionage activity. | Malpedia | Moderate |
+| CTI-003 | Longhorn is associated with Lambert, Hive, and Vault 7-related malware entries. | Malpedia | High |
+| CTI-004 | Longhorn has a published United States attribution assessment. | Malpedia | Moderate |
+| CTI-005 | The ProjectSauron search returned 41 results across relevant and unrelated thematic clusters. | Carrot2 | High |
+| CTI-006 | Academic research identified defensive countermeasures associated with ProjectSauron. | Academic Literature | High |
+| CTI-007 | Refined Longhorn search queries identified Vault 7 as a relevant intelligence lead. | Carrot2 | High |
+| CTI-008 | Email infrastructure verification provides preliminary technical intelligence but does not establish sender legitimacy. | CentralOps / Analytical Assessment | High |
+
+### 6.2 Intelligence Confidence Framework
+
+The following qualitative confidence framework was applied to organize and communicate intelligence findings.
+
+| Confidence Level | Definition |
+| :--- | :--- |
+| High | The finding is directly documented in the examined source or supported by clear collection evidence. |
+| Moderate | The finding is supported by published intelligence but requires additional corroboration. |
+| Low | The finding is based on limited, ambiguous, or insufficiently corroborated information. |
+| Undetermined | Available information is insufficient to establish a meaningful assessment. |
+
+Confidence ratings are specific to individual findings. High confidence that an association was documented by a source does not necessarily establish high confidence in the underlying attribution.
+
+### 6.3 Intelligence Gaps
+
+The following intelligence gaps remain unresolved:
+
+* Independent attribution of ProjectSauron and Longhorn operators.
+* Independent verification of reported malware capabilities.
+* Confirmation of the independence of overlapping intelligence sources.
+* Comprehensive email message authentication and header analysis.
+* Independent validation of defensive countermeasure effectiveness.
+
+These gaps identify opportunities for further investigation rather than evidence of confirmed malicious activity.
+
+### 6.4 Defensive Intelligence Recommendations
+
+Based on the collected intelligence, the following defensive measures are recommended:
+
+* Corroborate threat actor intelligence using multiple reputable sources.
+* Monitor relevant malware intelligence and published threat indicators.
+* Apply email authentication controls, including SPF, DKIM, and DMARC.
+* Conduct additional email header and infrastructure analysis when investigating suspected phishing.
+* Incorporate relevant threat intelligence into security monitoring and detection development.
+* Maintain documented source references, collection dates, and confidence assessments.
+* Periodically reassess intelligence findings as new information becomes available.
+
+These recommendations represent potential defensive applications of the collected intelligence rather than independently implemented security controls.
+
+---
+
+
+## 7. Conclusion
+
+This investigation demonstrates the application of multiple Open-Source Intelligence (OSINT) collection techniques to cyber threat intelligence, email infrastructure analysis, and cybersecurity research.
+Malpedia supported structured threat actor profiling and malware family identification. CentralOps provided preliminary email and domain infrastructure intelligence, while Carrot2 supported search query refinement, thematic clustering, and academic intelligence discovery.
+The investigation highlighted the importance of evaluating source reliability, distinguishing relevant information from unrelated results, and recognizing the limitations of publicly available intelligence.
+Rather than treating individual tool outputs as definitive evidence, the analysis emphasized contextual interpretation, corroboration, and transparent confidence assessments.
+The methodologies demonstrated in this project are relevant to defensive cybersecurity operations, phishing investigations, cyber threat intelligence collection, and SOC alert triage.
+
+---
+
+## 8. References & Technical Resources
+
+### Threat Intelligence Sources
+
+* Fraunhofer FKIE. (n.d.). [Malpedia — Malware and Threat Actor Intelligence](https://malpedia.caad.fkie.fraunhofer.de/).
+* Fraunhofer FKIE. (n.d.). [Malpedia — Longhorn](https://malpedia.caad.fkie.fraunhofer.de/actor/longhorn).
+
+### OSINT Collection Tools
+
+* CentralOps. (n.d.). [Email Dossier](https://centralops.net/co/EmailDossier.aspx).
+* Carrot2. (n.d.). [Search Results Clustering](https://search.carrot2.org/).
+
+### Academic Literature
+
+* Hassan, N. A., & Hijazi, R. (2018). *Open Source Intelligence Methods and Tools: A Practical Guide to Online Intelligence*. Apress.
+* Taylor, P. J., Dargahi, T., & Dehghantanha, A. (2019). Analysis of APT actors targeting IoT and big data systems: Shell_Crew, NetTraveler, ProjectSauron, CopyKittens, Volatile Cedar and Transparent Tribe as a case study. In *Handbook of Big Data and IoT Security* (pp. 257–272). Springer. https://doi.org/10.1007/978-3-030-10543-3_11
+
+### Source & Methodology Statement
+
+This report is based on academic OSINT investigations conducted in November 2026.
+Threat actor information and search engine results reflect the information available during the original collection period. Publicly available intelligence and infrastructure information may change over time.
+Intelligence confidence assessments represent analytical judgments developed for this investigation rather than official confidence ratings issued by the referenced sources.
