@@ -96,6 +96,26 @@ messages without displaying an unhandled traceback.
 * [CSV Output](./examples/sample_output.csv)
 * [JSON Output](./examples/sample_output.json)
 
+## Output Integrity & Consistency Validation
+
+The generated CSV and JSON files were independently
+parsed and compared to verify structured data
+consistency across both export formats.
+
+Validation confirmed:
+
+* Eight unique observable records in each file.
+* Identical record values across both output formats.
+* Consistent field names and observable classifications.
+* No duplicate observable records.
+* Successful exclusion of the intentionally invalid IPv4 address.
+* Correct defanging of network observables.
+* Preservation of cryptographic hash values.
+
+Both output formats passed structural and content
+validation, demonstrating consistent data export
+across the tested formats.
+
 ## Testing Metrics
 
 * Total manual validation checks: 14
