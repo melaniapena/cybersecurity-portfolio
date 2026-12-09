@@ -15,12 +15,12 @@ All investigations are conducted within educational or authorized environments. 
 
 ## Featured Projects
 
-| Domain | Project | Core Tools & Frameworks | Deliverable |
-| :--- | :--- | :--- | :--- |
-| **DFIR / Incident Response** | [Simulated Lazarus Group Digital Forensics Investigation](./01-incident-response) | FTK Imager, Autopsy, MITRE ATT&CK, NIST CSF 2.0 | Forensic investigation report, BLUF executive summary & structured IoC dataset |
-| **Network Forensics** | [ARP Broadcast Storm & Suspected Multi-Subnet Spoofing](./02-network-pcap-analysis) | Wireshark, Ethernet II, ARP Analysis | Packet-level investigation report, network IoCs & mitigation recommendations |
-| **Threat Intelligence** | [APT Threat Actor Profiling & OSINT Analysis](./03-threat-intelligence-osint) | Malpedia, Carrot2, Cyber Kill Chain | Comparative threat intelligence brief, OSINT search analysis & structured APT profiles |
-| **SOC Automation** | [Offline Python IoC Extractor & Defanger](./04-python-soc-tools) | Python 3, Regular Expressions, CSV, JSON | Standalone command-line utility for observable extraction, defanging & structured exports |
+| Domain | Project | Core Tools & Frameworks | Deliverables |
+|---|---|---|---|
+| Digital Forensics & Incident Response | [Simulated Lazarus Group Digital Forensics Investigation](01-incident-response/README.md) | FTK Imager, Autopsy, MITRE ATT&CK, NIST CSF 2.0 | [Report](01-incident-response/incident-investigation-report.md) · [Evidence](01-incident-response/evidence/README.md) · [IOCs](01-incident-response/iocs.csv) |
+| Network Security | [ARP Broadcast Storm & Suspected Multi-Subnet Spoofing](02-network-pcap-analysis/README.md) | Wireshark, Ethernet II, ARP Analysis | [Report](02-network-pcap-analysis/arp-storm-pcap-analysis.md) · [Evidence](02-network-pcap-analysis/evidence/README.md) · [Observables](02-network-pcap-analysis/network-iocs.csv) |
+| OSINT & Cyber Threat Intelligence | [Threat Actor Profiling & Intelligence Collection](03-threat-intelligence-osint/README.md) | Malpedia, CentralOps, Carrot2 | [Intelligence Brief](03-threat-intelligence-osint/threat-actor-osint-brief.md) · [Evidence](03-threat-intelligence-osint/evidence/README.md) · [CTI Dataset](03-threat-intelligence-osint/cti-profiles.csv) |
+| Security Automation | [Python Observable Extraction & Defanging Utility](04-python-soc-tools/README.md) | Python, Regex, CSV, JSON, CLI | [Source Code](04-python-soc-tools/ioc_defanger.py) · [Testing Report](04-python-soc-tools/testing-report.md) · [Evidence](04-python-soc-tools/evidence/README.md) |
 
 
 ## Repository Documentation
