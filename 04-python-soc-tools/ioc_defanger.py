@@ -16,24 +16,30 @@ import csv
 import ipaddress
 import json
 import re
+import sys
 from pathlib import Path
 from typing import Dict, List
 
 # Regular expressions for common cyber observables
 URL_PATTERN = re.compile(r"\b(?:https?|ftp)://[^\s<>\"'\]\)]+", re.IGNORECASE)
-IPV4_PATTERN = re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b")
+IPV4_PATTERN = re.compile(
+    r"(?<![\w.])(?:[0-9]{1,3}\.){3}[0-9]{1,3}(?!\w|\.[0-9])"
+)
 SHA256_PATTERN = re.compile(r"\b[a-fA-F0-9]{64}\b")
 SHA1_PATTERN = re.compile(r"\b[a-fA-F0-9]{40}\b")
 MD5_PATTERN = re.compile(r"\b[a-fA-F0-9]{32}\b")
 DOMAIN_PATTERN = re.compile(
-    r"\b(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+"
-    r"(?:com|net|org|io|gov|edu|ru|cn|kp|uk|de|xyz|top|info|biz|co)\b",
+    r"(?<![a-zA-Z0-9_.-])"
+    r"(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+"
+    r"(?:com|net|org|io|gov|edu|ru|cn|kp|uk|de|xyz|top|info|biz|co)"
+    r"(?![a-zA-Z0-9_-]|\.[a-zA-Z0-9_-])",
     re.IGNORECASE,
 )
 
 
+
 def defang_indicator(ioc_type: str, value: str) -> str:
-    """Convert live network indicators into safe, non-clickable notation."""
+    """Convert network observables into less readily clickable notation."""
     if ioc_type == "url":
         defanged = re.sub(r"^https://", "hxxps://", value, flags=re.IGNORECASE)
         defanged = re.sub(r"^http://", "hxxp://", defanged, flags=re.IGNORECASE)
@@ -54,7 +60,7 @@ def is_valid_ipv4(candidate: str) -> bool:
 
 
 def extract_iocs(raw_text: str) -> List[Dict[str, str]]:
-    """Extract and deduplicate IoCs from unstructured text."""
+    """Extract and deduplicate potential cybersecurity observables from text."""
     results: List[Dict[str, str]] = []
     seen = set()
 
@@ -71,13 +77,13 @@ def extract_iocs(raw_text: str) -> List[Dict[str, str]]:
                 }
             )
 
-    # 1. Extract URLs first and strip them so their hostnames aren't double-counted
-    urls = URL_PATTERN.findall(raw_text)
-    cleaned_text = raw_text
-    for url in urls:
-        clean_url = url.rstrip(".,;:")
+    
+    # 1. Extract URLs and exclude matched URL spans from subsequent extraction
+    for match in URL_PATTERN.finditer(raw_text):
+        clean_url = match.group().rstrip(".,;:")
         add_record("url", clean_url)
-        cleaned_text = cleaned_text.replace(clean_url, " ")
+
+    cleaned_text = URL_PATTERN.sub(" ", raw_text)
 
     # 2. Extract and validate IPv4 addresses
     for ip_candidate in IPV4_PATTERN.findall(cleaned_text):
@@ -100,8 +106,8 @@ def extract_iocs(raw_text: str) -> List[Dict[str, str]]:
 
 
 def export_csv(records: List[Dict[str, str]], output_path: Path) -> None:
-    """Write extracted IoCs to a SIEM-ready CSV file."""
-    with output_path.open("w", newline="", encoding="utf-8") as handle:
+    """Write extracted observables to a structured CSV file."""
+    with output_path.open("x", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(
             handle, fieldnames=["indicator_type", "indicator_value", "defanged_value"]
         )
@@ -111,43 +117,115 @@ def export_csv(records: List[Dict[str, str]], output_path: Path) -> None:
 
 def export_json(records: List[Dict[str, str]], output_path: Path) -> None:
     """Write extracted IoCs to a formatted JSON file."""
-    with output_path.open("w", encoding="utf-8") as handle:
+    with output_path.open("x", encoding="utf-8") as handle:
         json.dump(records, handle, indent=2)
 
 
-def main() -> None:
+
+def main() -> int:
+    """Process command-line arguments and manage tool execution."""
+
     parser = argparse.ArgumentParser(
-        description="Offline IoC Extractor & Defanger for Tier-1 SOC Triage"
+        description="Offline IoC Extractor & Defanger for SOC Triage"
     )
+
     parser.add_argument(
-        "-i", "--input", required=True, help="Path to raw log, email, or report file"
+        "-i", "--input",
+        required=True,
+        help="Path to raw log, email, or report file"
     )
+
     parser.add_argument(
-        "-o", "--output", default="extracted_iocs.csv", help="Output file path"
+        "-o", "--output",
+        default=None,
+        help="Output file path"
     )
+
     parser.add_argument(
-        "-f",
-        "--format",
+        "-f", "--format",
         choices=["csv", "json"],
         default="csv",
-        help="Output format (csv or json)",
+        help="Output format (csv or json)"
     )
+
     args = parser.parse_args()
 
     input_path = Path(args.input)
-    if not input_path.is_file():
-        raise FileNotFoundError(f"Input file not found: {input_path}")
+    output_path = Path(
+        args.output or f"extracted_iocs.{args.format}"
+    )
 
-    raw_content = input_path.read_text(encoding="utf-8", errors="ignore")
-    records = extract_iocs(raw_content)
+    try:
+        # Validate input file
+        if not input_path.is_file():
+            raise FileNotFoundError(
+                f"Input file not found or not a regular file: {input_path}"
+            )
 
-    output_path = Path(args.output)
-    if args.format == "json":
-        export_json(records, output_path)
-    else:
-        export_csv(records, output_path)
+        # Prevent overwriting the original input
+        if input_path.resolve() == output_path.resolve():
+            raise ValueError(
+                "Input and output paths must be different."
+            )
 
-    print(f"[+] Extracted {len(records)} unique IoCs -> {output_path}")
+        # Validate output destination
+        if output_path.exists():
+            raise FileExistsError(
+                f"Output file already exists: {output_path}"
+            )
+
+        if not output_path.parent.is_dir():
+            raise FileNotFoundError(
+                f"Output directory does not exist: {output_path.parent}"
+            )
+
+        if output_path.suffix.lower() != f".{args.format}":
+            raise ValueError(
+                f"Output extension must match the selected format: .{args.format}"
+            )
+
+        # Read and validate input content
+        raw_content = input_path.read_text(encoding="utf-8")
+
+        if not raw_content.strip():
+            raise ValueError(
+                "Input file is empty or contains only whitespace."
+            )
+
+        # Extract cybersecurity observables
+        records = extract_iocs(raw_content)
+
+        if not records:
+            print("[!] No supported observables were identified.")
+
+        # Export structured results
+        if args.format == "json":
+            export_json(records, output_path)
+        else:
+            export_csv(records, output_path)
+
+        print(
+            f"[+] Extracted {len(records)} unique observables "
+            f"-> {output_path}"
+        )
+
+        return 0
+
+    except UnicodeDecodeError:
+        print(
+            "[-] Error: Input file must contain valid UTF-8 text.",
+            file=sys.stderr
+        )
+        return 1
+
+    except (OSError, ValueError, RuntimeError) as error:
+        print(f"[-] Error: {error}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
+
 
 
 if __name__ == "__main__":
