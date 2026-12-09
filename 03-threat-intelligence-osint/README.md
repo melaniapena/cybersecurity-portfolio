@@ -40,6 +40,9 @@ The project emphasizes intelligence reliability, source evaluation, analytical l
 * Identified Remsec (`win.remsec_strider`) as an associated malware family.
 * Examined documented cyberespionage activity.
 * Evaluated attribution limitations and available threat actor information.
+* Researched Longhorn and its documented cyberespionage activity.
+* Examined published associations between Longhorn and tools referenced in the Vault 7 disclosures without treating these associations as independent attribution.
+
 
 #### 2. Email Infrastructure Analysis — CentralOps
 
