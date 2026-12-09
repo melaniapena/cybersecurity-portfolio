@@ -1,9 +1,54 @@
+
 # 01 | Digital Forensics & Incident Response (DFIR)
 
-## Featured Investigation: Suspected DPRK / Lazarus Group USB Media Analysis
-* **Scenario:** Forensic imaging and artifact examination of seized removable USB media (`NK-Hacker-USB2.E01`) conducted under a simulated `18 U.S.C. § 1030` search warrant targeting suspected DPRK Reconnaissance General Bureau (RGB) / Lazarus Group operations.
-* **Tools & Methodology:** Write-blocked physical acquisition and MD5/SHA-1 hash verification in **Exterro FTK Imager**, keyword indexing and deleted/recovered artifact examination in **Autopsy**, foreign-language document translation (Korean $\rightarrow$ English), **MITRE ATT&CK** timeline mapping, and **NIST CSF 2.0** remediation planning.
+## Featured Investigation: Simulated DPRK / Lazarus Group USB Media Analysis
+
+### Project Overview
+
+This academic digital forensics investigation examines a forensic image of removable USB media (`NK-Hacker-USB2.E01`) associated with suspected DPRK Reconnaissance General Bureau (RGB) / Lazarus Group activity within a simulated investigative scenario.
+
+The investigation focuses on forensic evidence integrity, recovered artifact analysis, suspected threat activity, and the development of evidence-based security recommendations.
+
+### Investigation Objectives
+
+* Verify the integrity of digital forensic evidence through cryptographic hash analysis.
+* Identify and examine relevant files and recovered artifacts.
+* Reconstruct suspected threat activity based on available evidence.
+* Map documented behaviors to relevant MITRE ATT&CK techniques.
+* Develop containment and remediation recommendations using NIST CSF 2.0.
+
+### Tools & Frameworks
+
+| Tool / Framework | Purpose |
+| :--- | :--- |
+| **Exterro FTK Imager** | Forensic imaging and evidence integrity verification |
+| **Autopsy** | File system analysis, keyword searches, and recovered artifact examination |
+| **MD5 & SHA-1** | Cryptographic hash verification |
+| **MITRE ATT&CK** | Threat behavior classification and technique mapping |
+| **NIST CSF 2.0** | Security risk management and remediation planning |
+| **Document Translation** | Korean-to-English analysis of recovered documents |
 
 ### Folder Contents
-* **[Incident Investigation Report (`incident-investigation-report.md`)](./incident-investigation-report.md)** — Full BLUF executive summary, chain-of-custody verification log, reconstructed attack timeline, technical artifact breakdown, and prioritized containment/hardening controls.
-* **[Indicators of Compromise (`iocs.csv`)](./iocs.csv)** — Machine-readable CSV containing raw and defanged IPs, target CIDRs, recovered file artifacts, cryptographic evidence hashes, and MITRE ATT&CK technique IDs.
+
+* **[Incident Investigation Report](./incident-investigation-report.md)** — BLUF executive summary, evidence verification, reconstructed activity timeline, technical artifact analysis, and prioritized security recommendations.
+
+* **[Indicators of Compromise (IoCs)](./iocs.csv)** — Structured CSV dataset containing network observables, recovered file artifacts, evidence hashes, and associated MITRE ATT&CK technique identifiers.
+
+### Skills Demonstrated
+
+* Digital forensic evidence handling
+* Cryptographic hash verification
+* File system and artifact analysis
+* Incident timeline reconstruction
+* Cyber threat intelligence analysis
+* MITRE ATT&CK technique mapping
+* Technical and executive-level reporting
+* Security remediation planning
+
+### Investigation Scope & Limitations
+
+This investigation was completed within a simulated academic environment. Threat actor attribution and operational details are evaluated within the context of the provided scenario and available forensic artifacts.
+
+Recovered documents may indicate suspected or planned activity but do not independently establish that every described operation occurred. Network observables and evidence hashes should not be interpreted as verified real-world malicious indicators without additional validation.
+
+The findings are presented for educational and professional portfolio purposes.
