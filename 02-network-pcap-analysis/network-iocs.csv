@@ -1,10 +1,14 @@
-indicator_type,indicator_value,defanged_value,context,confidence,mitre_technique
-mac_address,00:07:0d:af:f4:54,00:07:0d:af:f4:54,Single Cisco-attributed source MAC transmitting 622 broadcast ARP requests in ~29s,High,T1557.002
-ipv4,69.76.216.1,69.76.216[.]1,Spoofed sender gateway IP claimed by 00:07:0d:af:f4:54 in arp-storm.pcap,High,T1557.002
-ipv4,24.166.172.1,24.166.172[.]1,Spoofed sender gateway IP claimed by 00:07:0d:af:f4:54 in arp-storm.pcap,High,T1557.002
-ipv4,65.28.78.1,65.28.78[.]1,Spoofed sender gateway IP claimed by 00:07:0d:af:f4:54 in arp-storm.pcap,High,T1557.002
-ipv4,65.26.92.1,65.26.92[.]1,Spoofed sender gateway IP claimed by 00:07:0d:af:f4:54 in arp-storm.pcap,High,T1557.002
-ipv4,67.52.222.1,67.52.222[.]1,Spoofed sender gateway IP claimed by 00:07:0d:af:f4:54 in arp-storm.pcap,High,T1557.002
-ipv4,24.145.164.129,24.145.164[.]129,Spoofed sender gateway IP claimed by 00:07:0d:af:f4:54 in arp-storm.pcap,High,T1557.002
-ipv4,69.76.223.222,69.76.223[.]222,Probed target host IP in Frame 22 ARP broadcast sweep,Medium,T1046
-ipv4,24.166.173.159,24.166.173[.]159,Probed target host IP in Frame 1 ARP broadcast sweep,Medium,T1046
+observable_type,observable_value,defanged_value,role,context,observation_confidence,malicious_status,potential_mitre_technique
+mac_address,00:07:0d:af:f4:54,00:07:0d:af:f4:54,Source MAC,Single observed source MAC associated with 622 ARP requests,High,Unconfirmed,T1557.002
+ipv4,69.76.216.1,69.76.216[.]1,Claimed sender IP,Observed in Frame 22,High,Unconfirmed,T1557.002
+ipv4,24.166.172.1,24.166.172[.]1,Claimed sender IP,Observed in Frame 1,High,Unconfirmed,T1557.002
+ipv4,65.28.78.1,65.28.78[.]1,Claimed sender IP,Observed in Frame 4,High,Unconfirmed,T1557.002
+ipv4,65.26.92.1,65.26.92[.]1,Claimed sender IP,Observed in Frame 28,High,Unconfirmed,T1557.002
+ipv4,67.52.222.1,67.52.222[.]1,Claimed sender IP,Observed in Frame 66,High,Unconfirmed,T1557.002
+ipv4,24.145.164.129,24.145.164[.]129,Claimed sender IP,Observed in Frame 60,High,Unconfirmed,T1557.002
+ipv4,69.76.223.222,69.76.223[.]222,ARP target IP,Observed in Frame 22,High,Not established,N/A
+ipv4,24.166.173.159,24.166.173[.]159,ARP target IP,Observed in Frame 1,High,Not established,N/A
+ipv4,65.28.78.76,65.28.78[.]76,ARP target IP,Observed in Frame 4,High,Not established,N/A
+ipv4,65.26.92.195,65.26.92[.]195,ARP target IP,Observed in Frame 28,High,Not established,N/A
+ipv4,24.145.164.165,24.145.164[.]165,ARP target IP,Observed in Frame 60,High,Not established,N/A
+ipv4,67.52.222.107,67.52.222[.]107,ARP target IP,Observed in Frame 66,High,Not established,N/A
