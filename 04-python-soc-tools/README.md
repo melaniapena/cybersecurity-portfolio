@@ -153,6 +153,7 @@ using Python 3.9.6 and a simulated SOC security alert.
 * [Sample Input](./sample_alert.txt)
 * [Generated CSV Output](./examples/sample_output.csv)
 * [Generated JSON Output](./examples/sample_output.json)
+* [Execution Evidence & Screenshots](./evidence/README.md)
 
 Results reflect controlled manual testing and do not
 represent exhaustive production-level validation.
