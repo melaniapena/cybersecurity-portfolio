@@ -44,10 +44,8 @@ The analysis focuses on identifying anomalous network behavior, evaluating poten
 ### Folder Contents
 
 * **[ARP Storm & Spoofing Analysis Report](./arp-storm-pcap-analysis.md)** — Executive summary, packet telemetry analysis, IP-to-MAC address correlation, and defensive recommendations.
-
 * **[Network Observables & IoC Dataset](./network-iocs.csv)** — Structured CSV containing observed MAC addresses, claimed sender IP addresses, and target network observables.
-
-
+* **[Supporting Network Forensic Evidence](./evidence/README.md)** — Indexed collection of four original Wireshark screenshots documenting packet telemetry, ARP protocol filtering, deep packet inspection, and sender IP address correlation.
 
 ### Network Observable Classification
 
