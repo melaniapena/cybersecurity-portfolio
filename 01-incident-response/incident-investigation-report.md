@@ -68,10 +68,37 @@ Keyword indexing and string extraction in Autopsy identified structured targetin
 * **National Savings (`192.0.2.0/24`):** Listed in recovered targeting records in association with the Accel ATM network.
 **Analytical Assessment:** The recovered records suggest financial sector reconnaissance, credential targeting, and potential financial theft objectives. However, the artifacts alone do not independently confirm successful network compromise, unauthorized ATM transactions, or financial losses.
 
+
+#### Supporting Evidence
+
+![Financial Institution Reconnaissance](./evidence/01-bank-list-reconnaissance.png)
+
+*Figure 1. Recovered strings from the bank_list artifact identifying financial institution targeting records, private network ranges, and ATM network associations.*
+
+![Financial Sector Threat Analysis](./evidence/02-bank-list-threat-analysis.png)
+
+*Figure 2. Recovered records describing phishing-related backdoor activity, compromised administrative credentials, and planned ATM cash-out operations within the simulated investigation.*
+
+
 ### B. Operational Documentation & Foreign-Language Translation (`sony_hack_notes.pdf`)
 Autopsy keyword searches surfaced a Korean-language PDF document titled *"소니 해킹 노트 – 작전 보복"* (*Sony Hacking Note – Operation Retaliation*, dated October 5, 2023):
 * **Attribution & Motive:** The recovered operational document attributes the described activities to Lazarus Group under Reconnaissance General Bureau (RGB) directives. The document suggests retaliatory, financial, and coercive objectives within the simulated scenario. This attribution is based on the recovered documentation and was not independently corroborated through external threat intelligence or additional forensic evidence.
 * **Exfiltration Staging:** The recovered document identifies `confidential.docx` as a high-priority leak artifact and describes the proposed transfer of sensitive archives through an encrypted communication channel using proxy address `192.168.1.100`. This address falls within the RFC 1918 private IPv4 address space and cannot independently establish the location of an external relay server or confirm successful data exfiltration.
+
+
+
+#### Supporting Evidence
+
+![Recovered Korean Operational Document](./evidence/03-recovered-operational-document.png)
+
+*Figure 3. Recovered Korean-language operational brief dated October 5, 2023, describing a simulated retaliatory cyber campaign attributed to Lazarus Group.*
+
+![Operational Document Translation](./evidence/04-operational-document-translation.png)
+
+*Figure 4. Machine-assisted Korean-to-English translation using Google Translate to support intelligence analysis and timeline reconstruction.*
+
+**Translation Limitations:** Machine-generated translations may contain linguistic or contextual inaccuracies. The translated content was used to support preliminary intelligence analysis rather than as an independently certified translation.
+
 
 ### C. Network Obfuscation & VPN Relay Configuration (`vpn_config.txt`)
 
@@ -82,6 +109,14 @@ Examination of `vpn_config.txt` revealed an OpenVPN client profile containing en
   * `203.0.113.10:1194` — Associated with China within the simulated scenario. This address belongs to the TEST-NET-3 documentation range and does not represent verified operational infrastructure.
   * `185.255.255.1:1194` — Associated with Russia within the simulated scenario. Geographic location, ownership, and malicious activity were not independently verified.
 **Analytical Assessment:** The recovered configuration demonstrates potential encrypted tunneling capabilities. However, the presence of a VPN configuration alone does not confirm active command-and-control (C2) communications, successful connections, or data exfiltration.
+
+
+#### Supporting Evidence
+
+![Recovered OpenVPN Configuration](./evidence/05-vpn-configuration.png)
+
+*Figure 5. Recovered OpenVPN client configuration displaying encrypted tunneling settings and remote endpoints explicitly identified as fictional within the academic training scenario.*
+
 
 ---
 
