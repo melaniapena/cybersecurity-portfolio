@@ -118,6 +118,23 @@ Cryptographic hash values remain unchanged because they do not function as netwo
 * Threat intelligence processing
 * Defensive cybersecurity tool development
 
+
+### Error Handling & Data Protection
+
+The utility includes defensive programming measures designed to improve reliability and protect investigation data.
+
+* Input file existence validation.
+* Empty and whitespace-only input detection.
+* UTF-8 encoding validation.
+* Output directory validation.
+* Output format and file extension consistency checks.
+* Protection against accidental input and output file overwriting.
+* Descriptive command-line error messages.
+* Standard process exit codes for successful and unsuccessful execution.
+
+Existing output files are not automatically overwritten. Users must specify a new output filename or manually remove an existing export before repeating an extraction.
+These safeguards are designed to support reliable local processing of cybersecurity investigation data.
+
 ### Scope & Limitations
 
 This utility is designed as an educational and defensive cybersecurity project rather than a production-grade threat intelligence platform.
