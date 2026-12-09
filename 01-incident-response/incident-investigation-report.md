@@ -1,5 +1,10 @@
 # Digital Forensics & Incident Investigation Report: Suspected DPRK / Lazarus Group USB Media Analysis
 
+
+[← Back to Project Overview](./README.md) | [Portfolio Home](../README.md)
+
+---
+
 > **Disclaimer:** *This case study is based on a simulated forensic investigation and legal search-warrant exercise conducted for academic and professional skill development. All victim organizations, IP ranges, and evidentiary artifacts reflect controlled training scenario data.*
 
 ---
