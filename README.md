@@ -27,6 +27,7 @@ All investigations are conducted within educational or authorized environments. 
 
 - [Investigation & Development Methodology](METHODOLOGY.md) — Investigative procedures, analytical principles, evidence management, and responsible cybersecurity practices.
 - [Structured Data Documentation](DATA-DICTIONARY.md) — Dataset inventory, analytical confidence standards, data classification, and integrity guidelines.
+- [Security Policy](SECURITY.md) — Responsible use, data protection, security reporting, and software limitations.
 
 
 ## Core Competencies
