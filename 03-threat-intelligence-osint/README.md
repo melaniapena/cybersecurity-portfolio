@@ -66,6 +66,22 @@ The project emphasizes intelligence reliability, source evaluation, analytical l
 * Search result clustering supports intelligence discovery but requires manual relevance assessment.
 * Academic research provides additional context for evaluating threat actor behavior and defensive measures.
 
+
+### Supporting Investigation Evidence
+
+[View Supporting OSINT & Cyber Threat Intelligence Evidence](./evidence/README.md)
+
+The evidence collection includes original screenshots documenting:
+
+* Longhorn threat actor profiling using Malpedia.
+* Malware family identification and published attribution information.
+* Search query refinement using Carrot2.
+* Identification of Vault 7 as a relevant intelligence lead.
+
+Additional findings are documented in the original academic investigation report and referenced technical literature.
+Original screenshots for certain investigation components are unavailable. These limitations are documented to maintain analytical transparency.
+
+
 ### Skills Demonstrated
 
 * Open-Source Intelligence (OSINT)
