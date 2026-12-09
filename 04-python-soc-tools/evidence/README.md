@@ -5,14 +5,20 @@
 
 ---
 
-## Overview
+## Evidence Overview
 
-This directory contains screenshots captured during
-manual functionality testing of the Offline IoC
-Extractor & Defanger.
+This directory contains supporting execution screenshots
+documenting manual functionality testing of the Python
+observable extraction and defanging utility.
 
-Testing was conducted on December 9, 2026, using
-Python 3.9.6 in a macOS Terminal environment.
+The screenshots demonstrate command-line validation,
+CSV and JSON export functionality, and error handling.
+
+Detailed testing procedures, observed results, and
+limitations are documented in the
+[Functionality Testing Report](../testing-report.md).
+
+Personal system identifiers have been redacted for privacy.
 
 ## Evidence Index
 
