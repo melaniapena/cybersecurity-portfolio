@@ -5,6 +5,12 @@
 
 ---
 
+
+**Project Category:** Network Security  
+**Focus Area:** Packet Analysis and ARP Traffic Investigation  
+**Project Type:** Academic Network Security Lab  
+**Status:** Completed
+
 ## Featured Investigation: ARP Broadcast Storm & Suspected Multi-Subnet Spoofing
 
 ### Project Overview
