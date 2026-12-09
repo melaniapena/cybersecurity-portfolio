@@ -8,9 +8,15 @@
 
 ## Evidence Overview
 
-This directory contains original Wireshark screenshots collected during the academic investigation of `arp-storm.pcap`.
+This directory contains supporting Wireshark screenshots
+documenting packet inspection, traffic filtering,
+ARP activity, and network traffic correlation.
 
-The screenshots provide supporting evidence for packet telemetry analysis, ARP protocol filtering, Ethernet II and ARP header inspection, and sender IP address correlation.
+The evidence supports findings presented in the
+[ARP Storm Analysis Report](../arp-storm-pcap-analysis.md).
+
+Observed packet characteristics are distinguished
+from inferred attack activity and unconfirmed outcomes.
 
 ## Evidence Index
 
