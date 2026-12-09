@@ -1,9 +1,72 @@
-# 02 | Network Intrusion & Packet Analysis
 
-## Featured Investigation: ARP Broadcast Storm & Multi-Subnet Spoofing (`arp-storm.pcap`)
-* **Scenario:** Packet-level forensic triage of a 622-packet Layer-2 broadcast burst (`~29 seconds`) in **Wireshark**, isolating unidirectional ARP request flooding (`arp.opcode == 1`) and multi-subnet gateway IP spoofing originating from a single Cisco MAC address (`00:07:0d:af:f4:54`).
-* **Tools & Methodology:** Wireshark display filtering (`arp.opcode == 1`, `arp.opcode == 2`), Ethernet II / ARP header field inspection, cross-subnet IP-to-MAC correlation, and Layer-2 switch / SIEM detection rule engineering.
+# 02 | Network Forensics & Packet Analysis
+
+## Featured Investigation: ARP Broadcast Storm & Suspected Multi-Subnet Spoofing
+
+### Project Overview
+
+This academic network security investigation examines a packet capture (`arp-storm.pcap`) containing 622 packets recorded over approximately 29 seconds.
+
+Using Wireshark, the investigation identifies abnormal Layer-2 broadcast activity, repeated ARP requests, and suspicious IP-to-MAC address associations involving a single observed source MAC address (`00:07:0d:af:f4:54`).
+
+The analysis focuses on identifying anomalous network behavior, evaluating potential ARP spoofing, and developing defensive recommendations to mitigate similar activity.
+
+### Investigation Objectives
+
+* Analyze network traffic using Wireshark display filters.
+* Identify abnormal ARP broadcast patterns.
+* Examine Ethernet II and ARP header fields.
+* Correlate sender IP addresses with observed MAC addresses.
+* Evaluate potential ARP spoofing and network disruption.
+* Develop network security mitigation and monitoring recommendations.
+
+### Tools & Technologies
+
+| Tool / Technology | Purpose |
+| :--- | :--- |
+| **Wireshark** | Packet capture analysis and protocol inspection |
+| **Ethernet II** | Layer-2 frame and MAC address analysis |
+| **ARP** | IP-to-MAC address correlation and anomaly identification |
+| **Wireshark Display Filters** | Isolation of ARP requests and replies |
+| **Splunk SPL** | Illustrative detection query development |
+| **Dynamic ARP Inspection (DAI)** | Proposed mitigation against ARP spoofing |
+| **DHCP Snooping** | Proposed IP-to-MAC binding validation |
+| **Broadcast Storm Control** | Proposed mitigation against excessive broadcast traffic |
+
+### Key Findings
+
+* **622 packets** analyzed over approximately **29 seconds**.
+* **100% ARP request traffic** within the examined capture.
+* **Zero ARP replies** observed within the capture.
+* **Six distinct claimed sender IP addresses** associated with a single observed source MAC address.
+* Suspicious address associations consistent with potential ARP spoofing and broadcast flooding.
 
 ### Folder Contents
-* **[ARP Storm & Spoofing Analysis Report (`arp-storm-pcap-analysis.md`)](./arp-storm-pcap-analysis.md)** — Full executive summary, packet telemetry breakdown, multi-subnet spoofing correlation table, and switch/Splunk mitigation controls.
-* **[Network Indicators of Compromise (`network-iocs.csv`)](./network-iocs.csv)** — Machine-readable CSV of the offending source MAC address, six spoofed gateway IPs, and probed target hosts.
+
+* **[ARP Storm & Spoofing Analysis Report](./arp-storm-pcap-analysis.md)** — Executive summary, packet telemetry analysis, IP-to-MAC address correlation, and defensive recommendations.
+
+* **[Network Observables & IoC Dataset](./network-iocs.csv)** — Structured CSV containing observed MAC addresses, claimed sender IP addresses, and target network observables.
+
+### Skills Demonstrated
+
+* Network traffic analysis
+* Packet-level forensic investigation
+* Layer-2 protocol analysis
+* Wireshark display filtering
+* Suspicious network behavior identification
+* IP-to-MAC address correlation
+* Network security mitigation planning
+* Security monitoring and detection logic development
+* Technical and executive-level reporting
+
+### Investigation Scope & Limitations
+
+This investigation was conducted using an academic packet capture within an educational environment.
+
+The observed traffic patterns are consistent with an ARP broadcast storm and suspected ARP spoofing. However, the packet capture alone does not independently establish successful ARP cache poisoning, attacker identity, or the full operational impact on the affected network.
+
+The absence of ARP replies within the capture does not necessarily establish that no devices responded outside the available capture visibility.
+
+The Splunk detection query and network security controls are presented as illustrative defensive recommendations rather than validated production deployments.
+
+Network observables are retained for investigative context and should not automatically be classified as confirmed malicious indicators.
