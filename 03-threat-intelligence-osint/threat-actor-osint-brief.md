@@ -4,24 +4,61 @@
 
 ---
 
-## 1. Executive Summary (BLUF)
-Open-source intelligence profiling of **ProjectSauron** (`Strider`) and **Longhorn** (`APT-C-39` / `Lamberts`) demonstrates how nation-state cyberespionage groups leverage modular, multi-platform toolsets to sustain long-term covert access against government, telecommunications, financial, energy, and big-data environments. 
 
-From an OSINT collection standpoint, raw keyword searches on both actor monikers generated heavy false-positive noise (`85%+` non-cyber results on broad queries due to pop-culture and collegiate/agricultural collisions). Applying targeted Boolean/domain qualifiers in **Carrot2** successfully isolated peer-reviewed intrusion analysis and public disclosure correlation (`Vault 7`), enabling the extraction of a six-stage **Course of Action (CoA) Matrix** mapped across the Cyber Kill Chain.
+## 1. Executive Summary (BLUF)
+
+**Bottom Line Up Front:** This academic cyber threat intelligence investigation applied Open-Source Intelligence (OSINT) techniques to advanced persistent threat (APT) profiling, email infrastructure verification, and structured search engine intelligence collection.
+Using Malpedia, CentralOps Email Dossier, and Carrot2, the investigation examined publicly available intelligence to identify documented threat actor characteristics, associated malware families, email infrastructure information, and relevant cybersecurity research.
+Threat actor research focused on ProjectSauron and Longhorn, evaluating published intelligence, malware associations, and attribution limitations.
+Email infrastructure analysis examined domain validity, mail exchange records, and email verification results to evaluate technical indicators relevant to phishing investigations.
+Search engine clustering was used to identify relevant intelligence sources, refine search queries, and distinguish cybersecurity-related information from unrelated results.
+
+### Analytical Assessment
+The investigation demonstrates the value of combining multiple OSINT collection methods to develop contextualized cyber threat intelligence.
+However, publicly available intelligence, email verification results, and search engine associations do not independently establish threat actor identity, malicious intent, or confirmed compromise.
+The findings emphasize the importance of source evaluation, corroboration, responsible intelligence collection, and analytical transparency.
+
 
 ---
 
-## 2. Threat Actor Profiles (Malpedia & OSINT Correlation)
 
-| Intelligence Field | Profile A: `ProjectSauron` | Profile B: `Longhorn` |
+## 2. Intelligence Collection Methodology
+
+### 2.1 Intelligence Requirements
+
+The investigation was guided by the following intelligence requirements:
+
+* Identify documented threat actor aliases and associated malware families.
+* Examine publicly available threat actor attribution information.
+* Evaluate email address and domain infrastructure information.
+* Identify relevant academic and technical intelligence sources.
+* Distinguish relevant intelligence from unrelated or misleading information.
+* Assess analytical limitations and potential defensive applications.
+
+### 2.2 Collection Sources & Tools
+
+| Intelligence Source | Collection Method | Information Collected |
 | :--- | :--- | :--- |
-| **Primary Actor Name** | `ProjectSauron` | `Longhorn` |
-| **Tracked Aliases** | `Strider`, `Sauron` | `APT-C-39`, `Lamberts`, `PLATINUM TERMINAL`, `the Lamberts` |
-| **Attributed Origin** | Unattributed on Malpedia | United States (listed on Malpedia) |
-| **Active Since** | ~2011 (historical espionage campaigns) | At least `2011` |
-| **Associated Malware Families** | `win.remsec_strider` (`Remsec`) | `win.lambert`, `osx.lambert`, `elf.vault8_hive`, `win.unidentified_020_cia_vault7` |
-| **Targeted Sectors** | Government, military, telecommunications, financial, and IoT/big-data infrastructure | Government, international organizations, finance, telecom, energy, aerospace, IT, and education |
-| **Primary TTPs** | Modular covert implants, custom network protocols, passive credential/data harvesting | Zero-day exploitation, multi-OS backdoor Trojans (Windows/macOS/Linux), selective uninstallation on unintended targets |
+| Malpedia | Threat actor profile research | Actor aliases, malware associations, activity descriptions, and published attribution information |
+| CentralOps Email Dossier | Email infrastructure verification | Domain information, MX records, and email verification results |
+| Carrot2 | Search engine result clustering | Relevant intelligence sources, search categories, and thematic associations |
+| Academic Literature | Secondary source research | Documented APT activity and defensive countermeasures |
+
+### 2.3 Analytical Methodology
+
+The investigation applied the following analytical principles:
+
+1. **Collection:** Gather relevant information using publicly available intelligence tools.
+2. **Processing:** Organize collected information according to its relevance and investigative purpose.
+3. **Evaluation:** Examine source credibility, information quality, and potential limitations.
+4. **Correlation:** Compare related findings across available intelligence sources.
+5. **Analysis:** Develop evidence-based interpretations while considering alternative explanations.
+6. **Reporting:** Document findings, supporting evidence, and analytical limitations.
+
+### 2.4 Responsible OSINT Collection
+The investigation was conducted for academic and defensive cybersecurity purposes.
+Collected information was evaluated within the limitations of each intelligence source. Published threat actor associations were not treated as independently verified attribution, and email infrastructure verification was not treated as proof of sender legitimacy.
+Search engine results were manually evaluated for relevance before being incorporated into the investigation.
 
 ---
 
