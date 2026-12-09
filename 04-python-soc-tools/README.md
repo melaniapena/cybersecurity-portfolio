@@ -6,9 +6,7 @@
 ### Project Overview
 
 This project demonstrates the application of Python programming to defensive cybersecurity operations through the development of a standalone command-line utility designed to support Security Operations Center (SOC) alert triage and cyber threat intelligence processing.
-
 The tool extracts, validates, deduplicates, and defangs common cybersecurity observables from unstructured text, including incident logs, email content, security alerts, and threat intelligence reports.
-
 The utility operates locally using Python's standard library without requiring external packages, API credentials, or database connections.
 
 ### Project Objectives
@@ -95,6 +93,7 @@ Cryptographic hash values remain unchanged because they do not function as netwo
 | :--- | :--- |
 | [ioc_defanger.py](./ioc_defanger.py) | Python observable extraction and defanging utility |
 | [sample_alert.txt](./sample_alert.txt) | Sample security alert used to demonstrate tool functionality |
+| [examples/](./examples/) | Sample execution documentation and reproducibility instructions |
 
 ### Potential SOC Applications
 
