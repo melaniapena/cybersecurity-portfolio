@@ -1,0 +1,13 @@
+indicator_type,indicator_value,defanged_value,context,confidence,mitre_technique
+ipv4,203.0.113.10,203.0.113[.]10,China-based OpenVPN relay endpoint (UDP/1194) in vpn_config.txt,High,T1090.003
+ipv4,185.255.255.1,185.255.255[.]1,Russia-based OpenVPN relay endpoint (UDP/1194) in vpn_config.txt,High,T1090.003
+ipv4,192.168.1.100,192.168.1[.]100,Designated proxy server for encrypted exfiltration to DPRK in sony_hack_notes.pdf,High,T1090
+cidr,203.0.113.0/24,203.0.113[.]0/24,Target network range for MetroBank (Cirrus ATM network; phishing backdoor & admin credential compromise),High,T1566.001
+cidr,198.51.100.0/24,198.51.100[.]0/24,Target network range for Global Credit Union (PLUS ATM network; staged ATM cash-out),High,T1657
+cidr,192.168.10.0/24,192.168.10[.]0/24,Target network range for First Global Bank (STAR ATM network reconnaissance),Medium,T1595
+cidr,192.0.2.0/24,192.0.2[.]0/24,Target network range for National Savings (Accel ATM network reconnaissance),Medium,T1595
+file_artifact,confidential.docx,confidential[.]docx,High-priority sensitive document staged for public leak in Operation Retaliation,High,T1567
+file_artifact,vpn_config.txt,vpn_config[.]txt,OpenVPN client configuration (AES-256-CBC / SHA256 / UDP 1194) recovered from suspect USB,High,T1573.001
+file_artifact,sony_hack_notes.pdf,sony_hack_notes[.]pdf,Korean-language operational brief detailing Lazarus Group intrusion and extortion timeline,High,T1486
+md5,937a6a4e0d409751be0cf92c1e341711,937a6a4e0d409751be0cf92c1e341711,Verified forensic image hash of seized USB media (NK-Hacker-USB2.E01),High,N/A
+sha1,575c1097f1d1b24ece5a25a0f42e0fde27565749,575c1097f1d1b24ece5a25a0f42e0fde27565749,Verified forensic image hash of seized USB media (NK-Hacker-USB2.E01),High,N/A
