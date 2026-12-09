@@ -128,6 +128,16 @@ Malpedia describes Longhorn as a cyberespionage actor associated with sophistica
 The examined actor profile displayed a United States flag and documented associations between certain tools and the Vault 7 disclosures.
 These associations provide relevant intelligence leads but do not independently establish government sponsorship, operator identity, or responsibility for individual cyber operations.
 
+
+#### Supporting Evidence
+
+![Malpedia Longhorn Threat Actor Profile](./evidence/01-longhorn-profile.png)
+
+*Figure 1. Original Malpedia threat actor profile documenting Longhorn's aliases, associated malware families, published country attribution, and reported cyberespionage activity.*
+
+The published attribution and malware associations represent source-reported intelligence rather than independently verified findings.
+
+
 ### 3.4 Comparative Threat Actor Analysis
 
 | Intelligence Category | ProjectSauron | Longhorn |
@@ -268,7 +278,15 @@ A relevant academic publication was identified within the Targeting cluster.
 | Length | 16 pages |
 | DOI | `10.1007/978-3-030-10543-3_11` |
 
-[Access Academic Publication](https://doi.org/10.1007/978-3-030-10543-3_11)
+
+#### Supporting Academic Reference
+
+The defensive countermeasures discussed above are documented in Table 9 (Course of Action Matrix for ProjectSauron APT), page 269, of Taylor, Dargahi, and Dehghantanha (2019).
+
+The original academic table is referenced rather than reproduced in this public portfolio.
+
+[Access the Original Academic Publication](https://doi.org/10.1007/978-3-030-10543-3_11)
+
 
 #### Defensive Intelligence Findings
 
@@ -305,6 +323,18 @@ The refined search produced three results, including a reference to Vault 7.
 This result was relevant because the previously examined Malpedia profile also documented associations between certain Longhorn tools and the Vault 7 disclosures.
 The overlapping information provided a potential intelligence lead for further investigation.
 However, search engine associations do not independently establish threat actor attribution, government sponsorship, or operator identity.
+
+
+#### Supporting Evidence
+
+![Carrot2 Longhorn Search Results](./evidence/03-longhorn-search-results.png)
+
+*Figure 2. Original Carrot2 search results for the refined query `longhorn cyber espionage warfare`, displaying three retrieved results and identifying Vault 7 as a relevant intelligence lead.*
+
+The initial search returned 30 results, while the refined query returned three results, representing a 90% reduction in search volume.
+
+This reduction demonstrates the value of targeted search query refinement but does not independently establish improved accuracy or threat actor attribution.
+
 
 ### 5.5 Cross-Source Intelligence Correlation
 
