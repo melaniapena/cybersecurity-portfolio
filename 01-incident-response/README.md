@@ -33,6 +33,9 @@ The investigation focuses on forensic evidence integrity, recovered artifact ana
 * **[Structured Observables & IoC Dataset](./iocs.csv)** — Structured CSV dataset containing network observables, recovered and referenced file artifacts, forensic evidence integrity hashes, associated MITRE ATT&CK techniques, and validation status.
 
 * **Dataset Limitations:** Confidence ratings reflect confidence in the identification of recorded observables, not confirmation of malicious activity. Documentation addresses, private network ranges, and forensic evidence hashes are retained for investigative context and should not be imported directly into production security blocklists.
+  
+* **[Supporting Forensic Evidence](./evidence/README.md)** — Indexed collection of five investigation screenshots documenting recovered financial targeting records, operational documentation, machine-assisted translation, and VPN configuration analysis.
+
 
 ### Skills Demonstrated
 
