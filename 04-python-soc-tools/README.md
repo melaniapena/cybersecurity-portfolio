@@ -166,3 +166,51 @@ Regular expression-based extraction may produce false positives or omit certain 
 The utility does not perform live DNS resolution, reputation lookups, malware analysis, or independent threat verification.
 Output files contain both original and defanged observable values. Analysts should exercise caution when handling the original values.
 Additional validation and testing would be required before integration into production SOC or SIEM environments.
+
+
+## Project Outcomes & Demonstrated Competencies
+
+This project demonstrates the practical application of
+Python programming to defensive cybersecurity operations
+and security automation.
+
+### Technical Competencies
+
+* Python scripting and security automation.
+* Regular expression-based observable extraction.
+* IPv4 address validation.
+* Observable normalization and deduplication.
+* Network observable defanging.
+* Structured CSV and JSON data processing.
+* Command-line interface development.
+* Defensive programming and exception handling.
+* Input validation and output file protection.
+* Manual functionality testing and documentation.
+
+### Cybersecurity Applications
+
+* Security Operations Center (SOC) triage.
+* Cyber threat intelligence processing.
+* Incident response support.
+* Security alert analysis.
+* Observable preparation for further investigation.
+
+### Validated Results
+
+* 14 of 14 manual validation checks passed.
+* Eight unique observables successfully extracted.
+* Six observable categories demonstrated.
+* Two structured output formats validated.
+* Four error handling scenarios successfully tested.
+* Four supporting execution screenshots documented.
+
+### Future Enhancements
+
+* Automated unit testing using Python unittest or pytest.
+* IPv6 address extraction and validation.
+* Support for additional observable formats.
+* Large-scale log processing and performance testing.
+* Optional STIX 2.1-compatible data export.
+* Integration with authorized threat intelligence
+  and security monitoring platforms.
+
