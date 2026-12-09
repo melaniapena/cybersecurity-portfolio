@@ -5,6 +5,12 @@
 
 ---
 
+
+**Project Category:** Cyber Threat Intelligence  
+**Focus Area:** Open-Source Intelligence and Threat Actor Analysis  
+**Project Type:** Academic Cyber Intelligence Investigation  
+**Status:** Completed
+
 ## Featured Investigation: Threat Actor Profiling & Email Infrastructure Analysis
 
 ### Project Overview
