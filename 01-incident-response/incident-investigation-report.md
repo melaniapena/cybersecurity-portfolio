@@ -37,33 +37,40 @@ To preserve evidentiary admissibility and prevent media alteration, the physical
 
 ---
 
-## 3. Reconstructed Threat Timeline
-Cross-correlating recovered spreadsheet metadata (`bank_list`) and translated Korean-language operational documentation (`sony_hack_notes.pdf`) established the following chronological sequence of threat actor activity:
 
-| Timestamp | Campaign / Target | Activity & Forensic Finding | Artifact Source | MITRE ATT&CK |
+## 3. Reconstructed Threat Timeline
+
+Cross-referencing recovered spreadsheet records (`bank_list`) and translated Korean-language operational documentation (`sony_hack_notes.pdf`) produced the following chronological reconstruction of reported and planned threat activity within the simulated investigation.
+| Timestamp | Campaign / Target | Documented Activity | Artifact Source | Evidentiary Status |
 | :--- | :--- | :--- | :--- | :--- |
-| `2023-06-10 09:12:55` | **MetroBank** (`203.0.113.0/24`) | Backdoor implanted via spear-phishing email; administrative credentials compromised (`Cirrus` ATM network). | `bank_list` | `T1566.001` / `T1078` |
-| `2023-09-01` | **Media / Enterprise Target** | Spear-phishing emails distributed to executive leadership to harvest internal server credentials. | `sony_hack_notes.pdf` | `T1566.002` |
-| `2023-09-15` | **Media / Enterprise Target** | Exfiltration of `500 GB` of sensitive data, including employee records, unreleased scripts, and financial files. | `sony_hack_notes.pdf` | `T1041` |
-| `2023-09-20` | **Media / Enterprise Target** | Ransomware deployed to encrypt critical servers and coerce an operational halt. | `sony_hack_notes.pdf` | `T1486` |
-| `2023-09-25` | **Media / Enterprise Target** | Selective staging of sensitive internal files (`confidential.docx`) for public release to maximize reputational damage. | `sony_hack_notes.pdf` | `T1657` / `T1567` |
-| `2023-10-05` | **Operation Retaliation** | Operational review documented by Lazarus Group / RGB, designating encrypted data transfer via proxy `192.168.1.100`. | `sony_hack_notes.pdf` | `T1090` |
-| `Planned (2024)` | **Global Credit Union** (`198.51.100.0/24`) | Coordinated ATM cash-out operation staged targeting the `PLUS` ATM network. | `bank_list` | `T1657` |
+| `2023-06-10 09:12:55` | **MetroBank** (`203.0.113.0/24`) | Reported phishing-delivered backdoor and administrative credential compromise involving the Cirrus ATM network. | `bank_list` | Documented claim |
+| `2023-09-01` | **Media / Enterprise Target** | Reported spear-phishing campaign targeting executive leadership and internal server credentials. | `sony_hack_notes.pdf` | Documented claim |
+| `2023-09-15` | **Media / Enterprise Target** | Reported exfiltration of 500 GB of sensitive organizational data. | `sony_hack_notes.pdf` | Unverified operational claim |
+| `2023-09-20` | **Media / Enterprise Target** | Reported ransomware deployment targeting critical servers. | `sony_hack_notes.pdf` | Unverified operational claim |
+| `2023-09-25` | **Media / Enterprise Target** | Documented staging of sensitive internal files, including `confidential.docx`, for public release. | `sony_hack_notes.pdf` | Documented activity |
+| `2023-10-05` | **Operation Retaliation** | Operational review describing encrypted data transfer through proxy address `192.168.1.100`. | `sony_hack_notes.pdf` | Recovered documentation |
+| `Planned (2024)` | **Global Credit Union** (`198.51.100.0/24`) | Proposed ATM cash-out operation targeting the PLUS ATM network. | `bank_list` | Planned activity |
+
+### Timeline Limitations
+The dates and activities above were derived from recovered artifacts within the simulated investigation. They represent documented claims, reported operations, and potential future activities rather than independently verified attack execution.
+Additional evidence, including authentication logs, endpoint telemetry, network captures, and victim-side forensic artifacts, would be necessary to corroborate the reported compromises and establish a confirmed incident timeline.
 
 ---
 
 ## 4. Technical Artifact Analysis
 
+
 ### A. Financial Sector Reconnaissance & ATM Targeting (`bank_list`)
-Keyword indexing and string extraction in Autopsy uncovered structured targeting data spanning four financial institutions and six interbank ATM networks (`Cirrus`, `PLUS`, `Accel`, `STAR`, `Pulse`, and `NYCE`):
-* **First Global Bank (`192.168.10.0/24`):** Mapped to the **STAR** ATM network for reconnaissance.
-* **MetroBank (`203.0.113.0/24`):** Confirmed initial compromise via a phishing-delivered backdoor (`2023-06-10 09:12:55`) and compromised administrative credentials affecting the **Cirrus** ATM network.
-* **Global Credit Union (`198.51.100.0/24`):** Targeted on the **PLUS** ATM network for a synchronized ATM cash-out operation.
-* **National Savings (`192.0.2.0/24`):** Mapped to the **Accel** ATM network.
+Keyword indexing and string extraction in Autopsy identified structured targeting records involving four financial institutions and six interbank ATM networks (`Cirrus`, `PLUS`, `Accel`, `STAR`, `Pulse`, and `NYCE`).
+* **First Global Bank (`192.168.10.0/24`):** Listed in recovered records in association with reconnaissance targeting the STAR ATM network.
+* **MetroBank (`203.0.113.0/24`):** Recovered records describe a phishing-delivered backdoor and administrative credential compromise dated `2023-06-10 09:12:55`, involving the Cirrus ATM network.
+* **Global Credit Union (`198.51.100.0/24`):** Identified as a proposed target for a coordinated ATM cash-out operation involving the PLUS ATM network.
+* **National Savings (`192.0.2.0/24`):** Listed in recovered targeting records in association with the Accel ATM network.
+**Analytical Assessment:** The recovered records suggest financial sector reconnaissance, credential targeting, and potential financial theft objectives. However, the artifacts alone do not independently confirm successful network compromise, unauthorized ATM transactions, or financial losses.
 
 ### B. Operational Documentation & Foreign-Language Translation (`sony_hack_notes.pdf`)
 Autopsy keyword searches surfaced a Korean-language PDF document titled *"소니 해킹 노트 – 작전 보복"* (*Sony Hacking Note – Operation Retaliation*, dated October 5, 2023):
-* **Attribution & Motive:** Explicitly links tactical execution by **Lazarus Group** under Reconnaissance General Bureau (RGB) directives to conduct retaliatory cyber intrusions, financial collection, and coercive extortion.
+* **Attribution & Motive:** The recovered operational document attributes the described activities to Lazarus Group under Reconnaissance General Bureau (RGB) directives. The document suggests retaliatory, financial, and coercive objectives within the simulated scenario. This attribution is based on the recovered documentation and was not independently corroborated through external threat intelligence or additional forensic evidence.
 * **Exfiltration Staging:** The recovered document identifies `confidential.docx` as a high-priority leak artifact and describes the proposed transfer of sensitive archives through an encrypted communication channel using proxy address `192.168.1.100`. This address falls within the RFC 1918 private IPv4 address space and cannot independently establish the location of an external relay server or confirm successful data exfiltration.
 
 ### C. Network Obfuscation & VPN Relay Configuration (`vpn_config.txt`)
@@ -101,6 +108,42 @@ These observables should be interpreted within the context of the academic inves
 
 * [RFC 1918 — Address Allocation for Private Internets](https://www.rfc-editor.org/rfc/rfc1918)
 * [RFC 5737 — IPv4 Address Blocks Reserved for Documentation](https://www.rfc-editor.org/rfc/rfc5737)
+
+
+
+
+### E. MITRE ATT&CK Technique Mapping
+
+The following MITRE ATT&CK techniques were identified through analysis of recovered artifacts and documented threat behaviors within the simulated investigation.
+
+These mappings represent reported, suspected, or planned adversarial behaviors rather than independently confirmed attack execution.
+
+| Technique ID | Technique Name | Supporting Evidence | Analytical Confidence |
+| :--- | :--- | :--- | :--- |
+| [T1566](https://attack.mitre.org/techniques/T1566/) | Phishing | Recovered records describe phishing campaigns targeting financial institutions and enterprise personnel. | High |
+| [T1078](https://attack.mitre.org/techniques/T1078/) | Valid Accounts | Recovered documentation describes compromised administrative credentials and potential unauthorized account access. | Moderate |
+| [T1041](https://attack.mitre.org/techniques/T1041/) | Exfiltration Over C2 Channel | Operational documentation reports 500 GB of data exfiltration. However, the use of an established C2 channel was not independently verified. | Low / Conditional |
+| [T1486](https://attack.mitre.org/techniques/T1486/) | Data Encrypted for Impact | The recovered operational brief describes ransomware deployment targeting critical servers. | High |
+| [T1090](https://attack.mitre.org/techniques/T1090/) | Proxy | Recovered documentation describes proxy-based communications and potential network obfuscation. | Moderate |
+| [T1657](https://attack.mitre.org/techniques/T1657/) | Financial Theft | Financial institution targeting records describe planned ATM cash-out operations. | High |
+
+#### Analytical Confidence Methodology
+
+* **High:** The described behavior closely aligns with the technique definition and is explicitly documented in a recovered artifact.
+* **Moderate:** The available evidence supports a reasonable technique mapping, but additional operational details are required.
+* **Low / Conditional:** The technique is plausible, but essential supporting evidence is missing.
+
+Confidence ratings reflect the strength of the technique mapping, not confirmation that the described attack occurred.
+
+#### Mapping Limitations
+
+Specific phishing sub-techniques were not assigned because the available documentation does not sufficiently establish whether malicious attachments or links were used.
+
+Exfiltration Over Web Service (T1567) was excluded because the recovered artifacts do not identify a specific web service used for data exfiltration.
+
+Additional endpoint telemetry, authentication logs, network traffic captures, and victim-side forensic evidence would be required to validate the execution of these techniques.
+
+**Reference:** [MITRE ATT&CK Enterprise Matrix](https://attack.mitre.org/matrices/enterprise/)
 
 ---
 
