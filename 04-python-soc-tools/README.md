@@ -5,6 +5,12 @@
 
 ---
 
+
+**Project Category:** Defensive Security Automation  
+**Focus Area:** Observable Extraction, Validation, and Defanging  
+**Project Type:** Cybersecurity Portfolio Development Project  
+**Status:** Completed — Functionally Tested
+
 ## Featured Tool: Offline IoC Extractor & Defanger
 
 ### Project Overview
