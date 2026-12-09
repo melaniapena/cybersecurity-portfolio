@@ -9,10 +9,7 @@ domains, MD5, SHA-1, and SHA-256 hashes) using only the Python standard library.
 Usage:
     python3 ioc_defanger.py -i sample_alert.txt -o extracted_iocs.csv
     python3 ioc_defanger.py -i sample_alert.txt -o extracted_iocs.json --format json
-"""
 
-
-"""
 Offline IoC Extractor & Defanger
 ================================
 
@@ -317,7 +314,3 @@ def main() -> int:
 if __name__ == "__main__":
     sys.exit(main())
 
-
-
-if __name__ == "__main__":
-    main()
