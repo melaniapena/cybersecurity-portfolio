@@ -1,9 +1,57 @@
-[2026-11-18T14:22:09Z] ALERT: Suspicious outbound beacon detected from internal host 10.24.18.42
-[2026-11-18T14:22:10Z] DNS Query: cdn-update-sync.xyz -> Resolved to 203.0.113.45
-[2026-11-18T14:22:12Z] HTTP POST: http://cdn-update-sync.xyz/gate/checkin.php?id=9941
-[2026-11-18T14:22:15Z] Email Attachment Quarantine Notice:
-  Sender: billing-notice@secure-pay-verify.com
-  Attachment: Invoice_88412.pdf.exe
-  MD5: 937a6a4e0d409751be0cf92c1e341711
-  SHA1: 575c1097f1d1b24ece5a25a0f42e0fde27565749
-  SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+SIMULATED SOC SECURITY ALERT
+========================================
+Alert ID: SOC-2026-001
+Alert Type: Suspicious Network Activity
+Severity: High
+Status: Pending Investigation
+Environment: Simulated / Educational
+
+INCIDENT DESCRIPTION
+----------------------------------------
+A security monitoring system identified suspicious
+outbound network activity from an internal workstation.
+
+NETWORK OBSERVABLES
+----------------------------------------
+Internal Host: 10.24.18.42
+External Destination: 203.0.113.45
+
+Suspicious URL:
+https://update.example.com/gate/checkin.php?id=9941
+
+Associated Domains:
+update.example.com
+verify.example.org
+
+FILE HASH OBSERVABLES
+----------------------------------------
+MD5:
+d41d8cd98f00b204e9800998ecf8427e
+
+SHA-1:
+da39a3ee5e6b4b0d3255bfef95601890afd80709
+
+SHA-256:
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+DUPLICATE OBSERVABLES
+----------------------------------------
+Repeated destination: 203.0.113.45
+Repeated domain: verify.example.org
+
+VALIDATION TEST
+----------------------------------------
+Invalid IPv4 address: 999.999.999.999
+
+ANALYST NOTES
+----------------------------------------
+Extract, validate, deduplicate, and defang the
+network observables and file hashes for further analysis.
+
+DISCLAIMER
+----------------------------------------
+This alert contains simulated investigation data.
+The listed values are not confirmed malicious indicators.
+The hash values are known hashes of empty content and
+are included solely to demonstrate format extraction.
