@@ -117,7 +117,6 @@ Cryptographic hash values remain unchanged because they do not function as netwo
 * Threat intelligence processing
 * Defensive cybersecurity tool development
 
-
 ### Error Handling & Data Protection
 
 The utility includes defensive programming measures designed to improve reliability and protect investigation data.
@@ -133,6 +132,30 @@ The utility includes defensive programming measures designed to improve reliabil
 
 Existing output files are not automatically overwritten. Users must specify a new output filename or manually remove an existing export before repeating an extraction.
 These safeguards are designed to support reliable local processing of cybersecurity investigation data.
+
+## Testing & Validation
+
+The utility was manually tested in a macOS environment
+using Python 3.9.6 and a simulated SOC security alert.
+
+| Metric | Result |
+|---|---|
+| Manual Validation Checks | 14 |
+| Passed Checks | 14 |
+| Failed Checks | 0 |
+| Observed Pass Rate | 100% |
+| Unique Observables Extracted | 8 |
+| Output Formats Validated | CSV and JSON |
+
+### Supporting Documentation
+
+* [Functionality Testing & Validation Report](./testing-report.md)
+* [Sample Input](./sample_alert.txt)
+* [Generated CSV Output](./examples/sample_output.csv)
+* [Generated JSON Output](./examples/sample_output.json)
+
+Results reflect controlled manual testing and do not
+represent exhaustive production-level validation.
 
 ### Scope & Limitations
 
