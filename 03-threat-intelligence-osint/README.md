@@ -1,9 +1,84 @@
+
 # 03 | Cyber Threat Intelligence & OSINT
 
-## Featured Brief: APT Threat Actor Profiling & OSINT Clustering (`ProjectSauron` & `Longhorn`)
-* **Scenario:** Open-source intelligence investigation comparing two advanced persistent threat (APT) actors, **ProjectSauron** (`Strider`) and **Longhorn** (`APT-C-39` / `Lamberts`), by correlating structured malware family repositories (**Fraunhofer FKIE Malpedia**) with clustered web intelligence (**Carrot2**).
-* **Tools & Methodology:** Malpedia actor/family mapping, Carrot2 query disambiguation to eliminate false-positive entity collisions, peer-reviewed literature extraction, and **Cyber Kill Chain Course of Action (CoA)** defensive matrix development.
+## Featured Investigation: Threat Actor Profiling & Email Infrastructure Analysis
 
-### Folder Contents
-* **[APT Threat Intelligence & OSINT Brief (`threat-actor-osint-brief.md`)](./threat-actor-osint-brief.md)** — Full BLUF summary, comparative APT profile matrix, Carrot2 query-disambiguation breakdown, and seven-phase Cyber Kill Chain defensive matrix.
-* **[Structured APT & Malware Family Reference (`cti-profiles.csv`)](./cti-profiles.csv)** — Machine-readable CSV mapping tracked aliases, target operating systems, Malpedia family tags, and targeted sectors.
+### Project Overview
+
+This academic cyber threat intelligence investigation demonstrates the application of Open-Source Intelligence (OSINT) techniques to threat actor research, email infrastructure analysis, and structured intelligence collection.
+
+Using Malpedia, CentralOps, and Carrot2, the investigation examines publicly available threat intelligence, evaluates email and domain infrastructure, and identifies relevant cybersecurity research through search result clustering.
+
+The project emphasizes intelligence reliability, source evaluation, analytical limitations, and responsible information collection.
+
+### Investigation Objectives
+
+* Research advanced persistent threat (APT) actors using publicly available intelligence.
+* Identify associated malware families and documented threat actor aliases.
+* Evaluate email addresses, domain infrastructure, and mail exchange records.
+* Apply search engine clustering techniques to identify relevant intelligence sources.
+* Distinguish relevant intelligence from unrelated or misleading search results.
+* Evaluate source reliability and intelligence confidence.
+* Translate collected intelligence into defensive cybersecurity recommendations.
+
+### Tools & Technologies
+
+| Tool / Technology | Purpose |
+| :--- | :--- |
+| **Malpedia** | Threat actor profiling and malware family identification |
+| **CentralOps Email Dossier** | Email address and domain infrastructure analysis |
+| **Carrot2** | Search result clustering and intelligence discovery |
+| **DNS / MX Records** | Email infrastructure and mail server analysis |
+| **Cyber Kill Chain** | Analysis of documented defensive countermeasures |
+| **OSINT Methodology** | Publicly available intelligence collection and evaluation |
+
+### Investigation Components
+
+#### 1. Threat Actor Profiling — Malpedia
+
+* Researched ProjectSauron, also known as Strider or Sauron.
+* Identified Remsec (`win.remsec_strider`) as an associated malware family.
+* Examined documented cyberespionage activity.
+* Evaluated attribution limitations and available threat actor information.
+
+#### 2. Email Infrastructure Analysis — CentralOps
+
+* Examined email address verification results.
+* Evaluated domain validity and mail exchange records.
+* Reviewed available domain registration information.
+* Distinguished infrastructure validation from confirmed email legitimacy.
+
+#### 3. Search Engine Intelligence — Carrot2
+
+* Applied search result clustering to ProjectSauron research.
+* Identified relevant malware, targeting, attack, and analysis clusters.
+* Distinguished cybersecurity intelligence from unrelated search results.
+* Located academic research examining APT activity and defensive countermeasures.
+
+### Key Findings
+
+* ProjectSauron is associated with advanced cyberespionage activity and the Remsec malware family.
+* Country attribution was not explicitly established by the examined Malpedia actor profile.
+* Email infrastructure validation alone does not establish sender legitimacy or rule out phishing.
+* Search result clustering supports intelligence discovery but requires manual relevance assessment.
+* Academic research provides additional context for evaluating threat actor behavior and defensive measures.
+
+### Skills Demonstrated
+
+* Open-Source Intelligence (OSINT)
+* Cyber threat intelligence collection
+* Advanced persistent threat research
+* Malware family identification
+* Email and domain infrastructure analysis
+* DNS and MX record interpretation
+* Search engine intelligence collection
+* Source reliability assessment
+* Intelligence correlation and analytical reasoning
+* Technical intelligence reporting
+
+### Investigation Scope & Limitations
+This project was conducted within an academic cybersecurity environment using publicly available information and course-provided investigation materials.
+Threat actor information is based on published intelligence sources rather than independent attribution.
+Email verification and domain infrastructure results do not independently establish mailbox ownership, sender authenticity, or malicious intent.
+Search result counts, clusters, and publicly available infrastructure information may change over time.
+The investigation emphasizes responsible OSINT collection, analytical transparency, and the distinction between observed information and confirmed malicious activity.
