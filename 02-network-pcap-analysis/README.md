@@ -47,6 +47,20 @@ The analysis focuses on identifying anomalous network behavior, evaluating poten
 
 * **[Network Observables & IoC Dataset](./network-iocs.csv)** — Structured CSV containing observed MAC addresses, claimed sender IP addresses, and target network observables.
 
+
+
+### Network Observable Classification
+
+The `network-iocs.csv` dataset contains 13 documented network observables, including one source MAC address, six claimed sender IP addresses, and six ARP target IP addresses.
+
+* **Observation Confidence:** Represents confidence that an observable was recorded in the examined packet capture, not confidence that it is malicious.
+* **Malicious Status:** Distinguishes suspicious activity from confirmed indicators of compromise.
+* **Defanged Values:** Provides non-clickable representations of IP addresses for safer security reporting.
+* **MITRE ATT&CK Mapping:** T1557.002 (ARP Cache Poisoning) represents a potential behavioral association rather than a confirmed attack technique.
+
+The listed IP addresses and MAC address should not be used as production blocklist entries without additional investigation and corroboration.
+
+
 ### Skills Demonstrated
 
 * Network traffic analysis
