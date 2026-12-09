@@ -25,6 +25,7 @@ All investigations are conducted within educational or authorized environments. 
 
 ## Repository Documentation
 
+- [Investigation & Development Methodology](METHODOLOGY.md) — Investigative procedures, analytical principles, evidence management, and responsible cybersecurity practices.
 - [Structured Data Documentation](DATA-DICTIONARY.md) — Dataset inventory, analytical confidence standards, data classification, and integrity guidelines.
 
 
