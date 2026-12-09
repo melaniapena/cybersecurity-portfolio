@@ -116,6 +116,20 @@ Both output formats passed structural and content
 validation, demonstrating consistent data export
 across the tested formats.
 
+
+## Supporting Execution Evidence
+
+The following screenshots document actual execution
+and manual validation of the utility:
+
+* [E01 — CLI Validation](./evidence/01-cli-validation.png)
+* [E02 — CSV Export](./evidence/02-csv-export.png)
+* [E03 — JSON Export](./evidence/03-json-export.png)
+* [E04 — Error Handling](./evidence/04-error-handling.png)
+
+For detailed evidence descriptions, refer to the
+[Execution Evidence Index](./evidence/README.md).
+
 ## Testing Metrics
 
 * Total manual validation checks: 14
