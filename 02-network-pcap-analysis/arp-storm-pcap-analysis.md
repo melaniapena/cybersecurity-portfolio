@@ -49,6 +49,14 @@ Although Wireshark resolves the MAC address prefix to Cisco, vendor identificati
 The absence of ARP replies describes the available capture and does not necessarily indicate that no responses occurred elsewhere on the network.
 The average packet rate is calculated using the approximate capture duration and should be interpreted as an estimate rather than a measured peak transmission rate.
 
+
+### Supporting Evidence
+
+![Wireshark Capture Overview](./evidence/01-capture-overview.png)
+
+*Figure 1. Original Wireshark capture overview displaying 622 captured packets, repeated ARP broadcast activity, and a consistent observed source MAC address.*
+
+
 ---
 
 
@@ -59,6 +67,16 @@ Wireshark display filters were applied to examine the protocol distribution and 
 * `arp.opcode == 1` returned **622 of 622 packets (100.0%)**, establishing that every packet within the examined capture was an ARP request.
 * `arp.opcode == 2` returned **0 packets (0.0%)**, indicating that no ARP replies were observed within the available capture.
 The absence of observed ARP replies does not independently establish that no devices responded elsewhere on the network or that normal network activity was absent.
+
+
+#### Supporting Evidence
+
+![ARP Request Filtering](./evidence/03-arp-request-filter.png)
+
+*Figure 3. Wireshark display filter (`arp.opcode == 1`) confirming that all 622 captured packets (100%) were classified as ARP requests.*
+
+**Evidence Limitation:** A separate screenshot of the ARP reply filter is unavailable. However, the retained request filter screenshot accounts for all 622 captured packets.
+
 
 ### Step 2: Deep Packet Inspection (Reference Frame #22)
 Ethernet II and ARP header fields were examined in Frame `#22` (`t = 0.856709s`) to establish the packet structure and identify relevant network observables.
@@ -78,6 +96,14 @@ Ethernet II and ARP header fields were examined in Frame `#22` (`t = 0.856709s`)
 **Analytical Assessment:** Frame #22 demonstrates a broadcast ARP request in which the observed source MAC address claims the sender IP address `69.76.216.1` while attempting to resolve the MAC address associated with `69.76.223.222`.
 The individual frame does not independently establish spoofing. Its significance becomes apparent when correlated with additional frames containing different claimed sender IP addresses.
 
+
+#### Supporting Evidence
+
+![Frame 22 Deep Packet Inspection](./evidence/02-frame-inspection.png)
+
+*Figure 2. Expanded Ethernet II and ARP header inspection of Frame #22, displaying the observed source MAC address, broadcast destination, ARP request opcode, claimed sender IP address, and target IP address.*
+
+
 ### Step 3: Sender IP Correlation & Suspicious ARP Activity
 Comparison of selected frames identified six distinct claimed sender IP addresses associated with the same observed source MAC address (`00:07:0d:af:f4:54`).
 | Frame # | Timestamp (s) | Source MAC | Claimed Sender IP ("Tell") | Target IP ("Who has") | Observed Anomaly |
@@ -88,6 +114,16 @@ Comparison of selected frames identified six distinct claimed sender IP addresse
 | `28` | `1.065493` | `00:07:0d:af:f4:54` | `65.26.92.1` | `65.26.92.195` | Fourth distinct claimed sender IP in selected frames |
 | `60` | `2.027941` | `00:07:0d:af:f4:54` | `24.145.164.129` | `24.145.164.165` | Fifth distinct claimed sender IP in selected frames |
 | `66` | `2.114539` | `00:07:0d:af:f4:54` | `67.52.222.1` | `67.52.222.107` | Sixth distinct claimed sender IP in selected frames |
+
+
+#### Supporting Evidence
+
+![Sender IP Correlation](./evidence/04-sender-ip-correlation.png)
+
+*Figure 4. Selected packet records from Frames #60–70 demonstrating multiple claimed sender IP addresses associated with the same observed source MAC address.*
+
+The observed address associations support the hypothesis of suspicious ARP activity but do not independently confirm successful ARP cache poisoning or malicious intent.
+
 
 ### Step 4: Analytical Assessment & Alternative Explanations
 The repeated ARP broadcasts and changing claimed sender IP addresses are consistent with several potential explanations:
