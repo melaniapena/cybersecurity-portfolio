@@ -30,9 +30,9 @@ The investigation focuses on forensic evidence integrity, recovered artifact ana
 
 ### Folder Contents
 
-* **[Incident Investigation Report](./incident-investigation-report.md)** — BLUF executive summary, evidence verification, reconstructed activity timeline, technical artifact analysis, and prioritized security recommendations.
+* **[Structured Observables & IoC Dataset](./iocs.csv)** — Structured CSV dataset containing network observables, recovered and referenced file artifacts, forensic evidence integrity hashes, associated MITRE ATT&CK techniques, and validation status.
 
-* **[Indicators of Compromise (IoCs)](./iocs.csv)** — Structured CSV dataset containing network observables, recovered file artifacts, evidence hashes, and associated MITRE ATT&CK technique identifiers.
+* **Dataset Limitations:** Confidence ratings reflect confidence in the identification of recorded observables, not confirmation of malicious activity. Documentation addresses, private network ranges, and forensic evidence hashes are retained for investigative context and should not be imported directly into production security blocklists.
 
 ### Skills Demonstrated
 
