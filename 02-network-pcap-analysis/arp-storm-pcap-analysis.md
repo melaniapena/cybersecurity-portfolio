@@ -39,7 +39,7 @@ The findings support defensive recommendations involving Dynamic ARP Inspection 
 | **Total Packets Captured** | 622 packets |
 | **Protocol Distribution** | 100% ARP |
 | **Frame Length** | Uniform 60-byte frames as recorded in the capture |
-| **Average Packet Rate** | Approximately 21.4 packets per second |
+| **Average Packet Rate** | Approximately 21.5 packets per second |
 | **Source MAC Address** | `00:07:0d:af:f4:54` |
 | **MAC Vendor Resolution** | `Cisco_af:f4:54` (Wireshark vendor identification) |
 | **Destination MAC Address** | `ff:ff:ff:ff:ff:ff` (Layer-2 Broadcast) |
