@@ -14,10 +14,18 @@ Welcome! This repository showcases hands-on incident response case studies, netw
 
 
 
+
 ## Core Competencies
-* **Incident Analysis & Reporting:** Translating raw technical telemetry (PCAPs, email headers, authentication logs) into structured Indicators of Compromise (IoCs) and executive-ready remediation plans.
-* **Threat Intelligence & OSINT:** Infrastructure pivoting, campaign attribution mapping via MITRE ATT&CK, and bilingual (**English / Spanish**) open-source intelligence collection.
-* **Security Automation:** Building lightweight, standalone Python scripts to accelerate Tier-1 alert triage without external database dependencies.
+
+* **Digital Forensics & Incident Response:** Forensic evidence acquisition, cryptographic hash verification, artifact analysis, incident timeline reconstruction, and evidence-based reporting.
+
+* **Network Security & Traffic Analysis:** Packet-level analysis using Wireshark, identification of suspicious network behavior, protocol analysis, and development of defensive mitigation strategies.
+
+* **Cyber Threat Intelligence & OSINT:** Threat actor profiling, malware research, intelligence collection, search refinement, and bilingual (**English / Spanish**) open-source intelligence capabilities.
+
+* **Security Automation & Programming:** Development of lightweight, standalone Python utilities for observable extraction, indicator defanging, and structured CSV/JSON exports to support Tier-1 SOC operations.
+
+* **Cybersecurity Frameworks & Reporting:** Application of MITRE ATT&CK, NIST CSF 2.0, and the Cyber Kill Chain to security investigations, technical documentation, executive briefings, and remediation recommendations.
 
 ---
 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/melaniapena) | penamelania639@gmail.com
