@@ -1,6 +1,6 @@
-actor_name,aliases,attributed_origin,malware_family_tag,target_platforms,primary_sectors,source_tool
-ProjectSauron,Strider; Sauron,Unattributed,win.remsec_strider,Windows,Government; Telecom; Finance; IoT/Big Data,Malpedia; Carrot2
-Longhorn,APT-C-39; Lamberts; PLATINUM TERMINAL,United States,win.lambert,Windows,Government; Finance; Telecom; Energy; Aerospace,Malpedia; Carrot2
-Longhorn,APT-C-39; Lamberts; PLATINUM TERMINAL,United States,osx.lambert,macOS,Government; Finance; Telecom; Energy; Aerospace,Malpedia; Carrot2
-Longhorn,APT-C-39; Lamberts; PLATINUM TERMINAL,United States,elf.vault8_hive,Linux,Government; Finance; Telecom; Energy; Aerospace,Malpedia; Carrot2
-Longhorn,APT-C-39; Lamberts; PLATINUM TERMINAL,United States,win.unidentified_020_cia_vault7,Windows,Government; Finance; Telecom; Energy; Aerospace,Malpedia; Carrot2
+actor_name,aliases,reported_origin,malware_family_tag,target_platforms,reported_target_sectors,source_tool,confidence,analytical_notes
+ProjectSauron,Strider; Sauron,Unattributed,win.remsec_strider,Windows,Government; Telecom; Finance; IoT/Big Data,Malpedia; Carrot2,Not assessed,Source-reported associations; origin remains unattributed
+Longhorn,APT-C-39; Lamberts; PLATINUM TERMINAL,United States,win.lambert,Windows,Government; Finance; Telecom; Energy; Aerospace,Malpedia; Carrot2,Not assessed,Source-reported attribution and malware association
+Longhorn,APT-C-39; Lamberts; PLATINUM TERMINAL,United States,osx.lambert,macOS,Government; Finance; Telecom; Energy; Aerospace,Malpedia; Carrot2,Not assessed,Source-reported attribution and malware association
+Longhorn,APT-C-39; Lamberts; PLATINUM TERMINAL,United States,elf.vault8_hive,Linux,Government; Finance; Telecom; Energy; Aerospace,Malpedia; Carrot2,Not assessed,Source-reported attribution and malware association
+Longhorn,APT-C-39; Lamberts; PLATINUM TERMINAL,United States,win.unidentified_020_cia_vault7,Windows,Government; Finance; Telecom; Energy; Aerospace,Malpedia; Carrot2,Not assessed,Source-reported attribution and malware association
