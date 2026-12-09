@@ -6,7 +6,18 @@
 
 ---
 
-This directory contains supporting screenshots from the simulated DPRK / Lazarus Group USB media investigation.
+## Evidence Overview
+
+This directory contains supporting visual evidence
+collected during a simulated digital forensics and
+incident response investigation.
+
+The screenshots document observed artifacts and
+investigative findings referenced in the
+[Incident Investigation Report](../incident-investigation-report.md).
+
+Evidence is presented with contextual descriptions
+to support analytical transparency and traceability.
 
 ## Evidence Index
 
