@@ -5,6 +5,10 @@
 ![Type](https://img.shields.io/badge/Type-Capture%20the%20Flag-purple)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
+## Project Documentation
+
+- [Technical Investigation Write-Up](investigation-writeup.md)
+
 ## Project Overview
 
 Operation Hidden Route was a scenario-based Capture the Flag (CTF)
