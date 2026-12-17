@@ -5,6 +5,11 @@
 ![Type](https://img.shields.io/badge/Type-Capture%20the%20Flag-purple)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
+## Project Documentation
+
+- [Technical Investigation Write-Up](investigation-writeup.md)
+- [Forensic Report Writing Sample (PDF)](forensic-report-sample.pdf)
+
 ## Project Overview
 
 As part of a collaborative Capture the Flag (CTF) competition,
