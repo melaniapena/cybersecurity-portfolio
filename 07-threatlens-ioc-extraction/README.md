@@ -251,9 +251,7 @@ The application is designed to support analyst workflows rather than replace pro
 ## Ethical and Security Considerations
 
 All investigation evidence used throughout this project is synthetic and intended for educational and demonstration purposes.
-
 Extracted indicators represent potential investigative artifacts and should not be interpreted as independently verified malicious activity.
-
 The application does not replace professional investigative judgment, validated threat intelligence, or established evidence-handling procedures.
 
 ## Author
