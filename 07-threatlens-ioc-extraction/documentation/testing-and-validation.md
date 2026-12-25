@@ -71,7 +71,7 @@ RFC 1918 filtering correctly suppressed private IPv4 addresses while retaining n
 
 - [Test Dataset](../sample-data/private-ip-filtering.txt)
 - [Filtering Enabled](../screenshots/07-private-ip-filter-enabled.PNG)
-- [Filtering Disabled](../screenshots/08-private-ip-filter-disabled.PNG)
+- [Filtering Disabled](../screenshots/08-private-ip-filter-disabled.png.PNG)
 
 ### Allowlist Filtering
 
