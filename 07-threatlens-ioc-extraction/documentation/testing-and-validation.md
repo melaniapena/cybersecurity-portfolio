@@ -48,70 +48,69 @@ Expected results were established before testing and compared against the applic
 ThreatLens successfully identified URLs, IPv4 addresses, domains, email addresses, and MD5, SHA-1, and SHA-256 hashes.
 
 - [Test Dataset](../sample-data/basic-ioc-extraction.txt)
-- [Screenshot](../screenshots/01-basic-extraction.png)
+- [Screenshot](../screenshots/01-basic-extraction.PNG)
 
 ### Defanging Formats
 
 All three supported defanging formats were evaluated. Indicator counts remained consistent when switching between standard, strict, and parentheses notation.
 
-- [Standard Notation](../screenshots/03-standard-defanging.png)
-- [Strict Notation](../screenshots/04-strict-defanging.png)
-- [Parentheses Notation](../screenshots/05-parentheses-defanging.png)
+- [Standard Notation](../screenshots/03-standard-defanging.PNG)
+- [Strict Notation](../screenshots/04-strict-defanging.PNG)
+- [Parentheses Notation](../screenshots/05-parentheses-defanging.PNG)
 
 ### Deduplication and Normalization
 
 Repeated indicators in original and previously defanged formats were consolidated while preserving occurrence counts and source line references.
 
 - [Test Dataset](../sample-data/deduplication-test.txt)
-- [Screenshot](../screenshots/06-deduplication-normalization.png)
+- [Screenshot](../screenshots/06-deduplication-normalization.PNG)
 
 ### Private IP Filtering
 
 RFC 1918 filtering correctly suppressed private IPv4 addresses while retaining non-private test addresses. Boundary testing was also conducted for the 172.16.0.0/12 range.
 
 - [Test Dataset](../sample-data/private-ip-filtering.txt)
-- [Filtering Enabled](../screenshots/07-private-ip-filter-enabled.png)
-- [Filtering Disabled](../screenshots/08-private-ip-filter-disabled.png)
+- [Filtering Enabled](../screenshots/07-private-ip-filter-enabled.PNG)
+- [Filtering Disabled](../screenshots/08-private-ip-filter-disabled.PNG)
 
 ### Allowlist Filtering
 
 Custom domain and IP address entries were successfully suppressed without removing unrelated indicators.
 
 - [Test Dataset](../sample-data/allowlist-test.txt)
-- [Allowlist Configuration](../screenshots/09-allowlist-configuration.png)
-- [Allowlist Disabled](../screenshots/10-allowlist-disabled.png)
-- [Allowlist Enabled](../screenshots/11-allowlist-enabled.png)
+- [Allowlist Configuration](../screenshots/09-allowlist-configuration.PNG)
+- [Allowlist Disabled](../screenshots/10-allowlist-disabled.PNG)
+- [Allowlist Enabled](../screenshots/11-allowlist-enabled.PNG)
 
 ### Phishing Email Analysis
 
 Synthetic phishing evidence was processed to extract relevant indicators, reduce unnecessary matches, and associate analyst notes with individual indicators.
 
 - [Test Dataset](../sample-data/phishing-email.txt)
-- [Workbench Results](../screenshots/12-phishing-email-analysis.png)
-- [Analysis Dashboard](../screenshots/13-phishing-analysis-dashboard.png)
+- [Workbench Results](../screenshots/12-phishing-email-analysis.PNG)
+- [Analysis Dashboard](../screenshots/13-phishing-analysis-dashboard.PNG)
 
 ### Firewall Log Analysis
 
 Simulated firewall logs were analyzed to evaluate indicator extraction, occurrence tracking, deduplication, and filtering.
 
 - [Test Dataset](../sample-data/firewall-logs.txt)
-- [Workbench Results](../screenshots/14-firewall-log-analysis.png)
-- [Analysis Dashboard](../screenshots/15-firewall-analysis-dashboard.png)
+- [Workbench Results](../screenshots/14-firewall-log-analysis.PNG)
+- [Analysis Dashboard](../screenshots/15-firewall-analysis-dashboard.PNG)
 
 ### Investigation Report Generation
 
 ThreatLens successfully generated a structured PDF containing an executive summary, analyst notes, defanged indicators, source line references, and recommended investigative actions.
 
-- [Report Preview](../screenshots/02-investigation-report.png)
+- [Report Preview](../screenshots/02-investigation-report.PNG)
 - [Sample Investigation Report](../reports/TL-TEST-001-Investigation-Report.pdf)
 
 ### Output Formats
 
-Markdown, JSON, and plain text previews were evaluated for indicator consistency and preservation of defanged notation. Markdown clipboard functionality was also verified.
+JSON and plain text previews were evaluated for indicator consistency and preservation of defanged notation. Markdown clipboard functionality was also verified.
 
-- [Markdown Output](../screenshots/16-markdown-output.png)
-- [JSON Output](../screenshots/17-json-output.png)
-- [Plain List Output](../screenshots/18-plain-list-output.png)
+- [JSON Output](../screenshots/17-json-output.PNG)
+- [Plain List Output](../screenshots/18-plain-list-output.PNG)
 
 ### Edge Cases and Input Validation
 
@@ -119,9 +118,9 @@ Malformed IPv4 addresses, incomplete email addresses, invalid hashes, ordinary t
 
 - [Input Validation Dataset](../sample-data/input-validation.txt)
 - [Ordinary Text Dataset](../sample-data/no-indicators.txt)
-- [Malformed Input](../screenshots/19-input-validation.png)
-- [Ordinary Text](../screenshots/20-no-indicators.png)
-- [Empty Input](../screenshots/21-empty-input.png)
+- [Malformed Input](../screenshots/19-input-validation.PNG)
+- [Ordinary Text](../screenshots/20-no-indicators.PNG)
+- [Empty Input](../screenshots/21-empty-input.PNG)
 
 ## Measurable Results
 
