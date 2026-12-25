@@ -1,0 +1,6 @@
+{
+  "name": "Defang — IoC Extractor & Defanger",
+  "description": "Extract, deduplicate, and defang IP addresses, URLs, domains, email addresses, and file hashes from raw logs and investigation notes into copy-paste-ready Markdown or JSON tables.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
