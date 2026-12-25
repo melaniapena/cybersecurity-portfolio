@@ -1,0 +1,25 @@
+INCIDENT ID: TL-TEST-006
+
+From: IT Support <helpdesk@account-alert.example>
+To: employee@corporate.example
+Reply-To: verification@fake-support.example
+Subject: URGENT - Password Expiration Notice
+X-Originating-IP: 203.0.113.88
+Authentication-Results: spf=fail; dkim=fail; dmarc=fail
+
+Dear Employee,
+
+Your corporate password will expire within 24 hours.
+Please verify your account using the following link:
+
+https://account-verification.example/reset
+
+If the verification page is unavailable, use:
+
+https://backup-verification.example/login
+
+Attachment: Account_Verification.zip
+SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+Internal Relay: 192.168.1.50
+Trusted DNS Resolver: 192.0.2.100

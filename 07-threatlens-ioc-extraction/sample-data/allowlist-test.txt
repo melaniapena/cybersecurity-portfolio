@@ -1,0 +1,12 @@
+INCIDENT ID: TL-TEST-005
+Test Type: Allowlist Filtering
+
+Trusted Indicators:
+trusted-service.example
+192.0.2.100
+
+Untrusted Test Indicators:
+suspicious-service.example
+203.0.113.100
+198.51.100.200
+unknown-host.example

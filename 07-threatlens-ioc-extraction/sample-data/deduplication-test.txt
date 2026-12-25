@@ -1,0 +1,16 @@
+INCIDENT ID: TL-TEST-003
+Test Type: Deduplication and Normalization
+
+203.0.113.50
+203.0.113.50
+203[.]0[.]113[.]50
+
+https://phishing-test.example/login
+https://phishing-test.example/login
+hxxps://phishing-test[.]example/login
+
+suspicious-host.example
+suspicious-host[.]example
+
+admin@fake-support.example
+admin[@]fake-support[.]example
