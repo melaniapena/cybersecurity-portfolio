@@ -1,0 +1,940 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 612. 792.]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 9059
+>>
+stream
+0.200025 w
+0 G
+BT
+/F2 9 Tf
+10.3499999999999996 TL
+0.145 0.388 0.922 rg
+48. 744. Td
+(CYBERSECURITY INVESTIGATION REPORT) Tj
+ET
+BT
+/F2 18 Tf
+20.6999999999999993 TL
+0.059 0.09 0.165 rg
+48. 726. Td
+(Simulated Phishing Incident - IoC Analysis) Tj
+ET
+0.97 0.98 0.99 rg
+0.89 0.91 0.94 RG
+0.75 w
+48. 700. 516. -52. re
+B
+BT
+/F2 7.5 Tf
+8.625 TL
+0.392 0.455 0.545 rg
+58. 682. Td
+(CASE ID) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+58. 666. Td
+(TL-TEST-001) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.392 0.455 0.545 rg
+187. 682. Td
+(ANALYST) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+187. 666. Td
+(Melania Pena) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.392 0.455 0.545 rg
+316. 682. Td
+(ANALYSIS DATE) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+316. 666. Td
+(2026-12-14) Tj
+ET
+BT
+/F2 7.5 Tf
+8.625 TL
+0.392 0.455 0.545 rg
+445. 682. Td
+(DEFANG FORMAT) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.059 0.09 0.165 rg
+445. 666. Td
+(standard \(8 IoCs\)) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.09 0.165 rg
+48. 624. Td
+(1. Executive Summary) Tj
+ET
+0.89 0.91 0.94 RG
+0.75 w
+48. 618. m
+564. 618. l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 604. Td
+(Regex-based extraction processed 12 source lines \(420 characters\), identifying 10 raw pattern matches and) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 590. Td
+(collapsing 0 duplicate occurrences. 2 additional unique indicators were suppressed by active filtering or allowlist) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 576. Td
+(rules. 8 unique indicators are documented below using standard defanging notation so all network artifacts remain) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 562. Td
+(non-clickable. The included indicator set comprises 1 URL, 1 Domain, 2 IPv4, 1 Email, 1 SHA-256, 1 SHA-1, 1 MD5.) Tj
+ET
+0.97 0.98 0.99 rg
+0.89 0.91 0.94 RG
+48. 542. 516. -38. re
+B
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+58. 528. Td
+(Raw Matches) Tj
+ET
+BT
+/F6 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+58. 513. Td
+(10) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+187. 528. Td
+(Duplicates Removed) Tj
+ET
+BT
+/F6 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+187. 513. Td
+(0) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+316. 528. Td
+(Suppressed) Tj
+ET
+BT
+/F6 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+316. 513. Td
+(2) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.392 0.455 0.545 rg
+445. 528. Td
+(Active Included) Tj
+ET
+BT
+/F6 11 Tf
+12.6499999999999986 TL
+0.059 0.09 0.165 rg
+445. 513. Td
+(8) Tj
+ET
+BT
+/F1 8.5 Tf
+9.7749999999999986 TL
+0.392 0.455 0.545 rg
+48. 496. Td
+(Active suppression rules — Private IPs: On \(0\), URL/Email Nested Domains: On \(2\), Allowlist: Off \(0\).) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.09 0.165 rg
+48. 468. Td
+(2. Analyst Notes) Tj
+ET
+0.89 0.91 0.94 RG
+0.75 w
+48. 462. m
+564. 462. l
+S
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 448. Td
+(This investigation was conducted using synthetic phishing evidence to evaluate the functionality and accuracy of) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 434. Td
+(ThreatLens. The objective was to validate automated IoC extraction, classification, defanging, and report generation.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 420. Td
+(All eight expected indicators were successfully identified, while two nested domains were correctly suppressed. The) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0.2 0.255 0.333 rg
+48. 406. Td
+(indicators are intended for testing purposes and do not represent confirmed malicious activity.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.09 0.165 rg
+48. 376. Td
+(3. Extracted Indicators of Compromise \(Defanged\)) Tj
+ET
+0.89 0.91 0.94 RG
+0.75 w
+48. 370. m
+564. 370. l
+S
+0.95 0.96 0.98 rg
+48. 366. 516. -18. re
+f
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+52. 354. Td
+(Type) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+106. 354. Td
+(Defanged Indicator) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+360.9599999999999795 354. Td
+(Hits) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+386. 354. Td
+(Lines) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 354. Td
+(Analyst Note) Tj
+ET
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.118 0.161 0.231 rg
+52. 338. Td
+(URL) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.059 0.09 0.165 rg
+106. 338. Td
+(hxxps://secure-login[.]example/verify) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.2 0.255 0.333 rg
+371.0799999999999841 338. Td
+(1) Tj
+ET
+BT
+/F5 7.8 Tf
+8.9699999999999989 TL
+0.392 0.455 0.545 rg
+386. 338. Td
+(L4) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 338. Td
+(—) Tj
+ET
+0.95 0.96 0.98 RG
+0.5 w
+48. 327. m
+564. 327. l
+S
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.118 0.161 0.231 rg
+52. 319. Td
+(Domain) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.059 0.09 0.165 rg
+106. 319. Td
+(malicious-update[.]example) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.2 0.255 0.333 rg
+371.0799999999999841 319. Td
+(1) Tj
+ET
+BT
+/F5 7.8 Tf
+8.9699999999999989 TL
+0.392 0.455 0.545 rg
+386. 319. Td
+(L7) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 319. Td
+(—) Tj
+ET
+0.95 0.96 0.98 RG
+0.5 w
+48. 308. m
+564. 308. l
+S
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.118 0.161 0.231 rg
+52. 300. Td
+(IPv4) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.059 0.09 0.165 rg
+106. 300. Td
+(198[.]51[.]100[.]72) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.2 0.255 0.333 rg
+371.0799999999999841 300. Td
+(1) Tj
+ET
+BT
+/F5 7.8 Tf
+8.9699999999999989 TL
+0.392 0.455 0.545 rg
+386. 300. Td
+(L6) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 300. Td
+(—) Tj
+ET
+0.95 0.96 0.98 RG
+0.5 w
+48. 289. m
+564. 289. l
+S
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.118 0.161 0.231 rg
+52. 281. Td
+(IPv4) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.059 0.09 0.165 rg
+106. 281. Td
+(203[.]0[.]113[.]45) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.2 0.255 0.333 rg
+371.0799999999999841 281. Td
+(1) Tj
+ET
+BT
+/F5 7.8 Tf
+8.9699999999999989 TL
+0.392 0.455 0.545 rg
+386. 281. Td
+(L5) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 281. Td
+(—) Tj
+ET
+0.95 0.96 0.98 RG
+0.5 w
+48. 270. m
+564. 270. l
+S
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.118 0.161 0.231 rg
+52. 262. Td
+(Email) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.059 0.09 0.165 rg
+106. 262. Td
+(support[@]fake-billing[.]example) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.2 0.255 0.333 rg
+371.0799999999999841 262. Td
+(1) Tj
+ET
+BT
+/F5 7.8 Tf
+8.9699999999999989 TL
+0.392 0.455 0.545 rg
+386. 262. Td
+(L8) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 262. Td
+(—) Tj
+ET
+0.95 0.96 0.98 RG
+0.5 w
+48. 251. m
+564. 251. l
+S
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.118 0.161 0.231 rg
+52. 243. Td
+(SHA-256) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.059 0.09 0.165 rg
+106. 243. Td
+(e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934) Tj
+T* (ca495991b7852b855) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.2 0.255 0.333 rg
+371.0799999999999841 243. Td
+(1) Tj
+ET
+BT
+/F5 7.8 Tf
+8.9699999999999989 TL
+0.392 0.455 0.545 rg
+386. 243. Td
+(L12) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 243. Td
+(—) Tj
+ET
+0.95 0.96 0.98 RG
+0.5 w
+48. 221. m
+564. 221. l
+S
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.118 0.161 0.231 rg
+52. 213. Td
+(SHA-1) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.059 0.09 0.165 rg
+106. 213. Td
+(da39a3ee5e6b4b0d3255bfef95601890afd80709) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.2 0.255 0.333 rg
+371.0799999999999841 213. Td
+(1) Tj
+ET
+BT
+/F5 7.8 Tf
+8.9699999999999989 TL
+0.392 0.455 0.545 rg
+386. 213. Td
+(L11) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 213. Td
+(—) Tj
+ET
+0.95 0.96 0.98 RG
+0.5 w
+48. 202. m
+564. 202. l
+S
+BT
+/F2 8 Tf
+9.1999999999999993 TL
+0.118 0.161 0.231 rg
+52. 194. Td
+(MD5) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.059 0.09 0.165 rg
+106. 194. Td
+(d41d8cd98f00b204e9800998ecf8427e) Tj
+ET
+BT
+/F5 8.2 Tf
+9.4299999999999979 TL
+0.2 0.255 0.333 rg
+371.0799999999999841 194. Td
+(1) Tj
+ET
+BT
+/F5 7.8 Tf
+8.9699999999999989 TL
+0.392 0.455 0.545 rg
+386. 194. Td
+(L10) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.278 0.333 0.412 rg
+452. 194. Td
+(—) Tj
+ET
+0.95 0.96 0.98 RG
+0.5 w
+48. 183. m
+564. 183. l
+S
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.059 0.09 0.165 rg
+48. 163. Td
+(4. Recommended Next Steps) Tj
+ET
+0.89 0.91 0.94 RG
+0.75 w
+48. 157. m
+564. 157. l
+S
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+48. 143. Td
+(1. Query web proxy, secure web gateway, and recursive DNS logs for historical requests to the extracted URLs and) Tj
+T* (domains.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+48. 112. Td
+(2. Search firewall, VPN, and network flow telemetry for inbound or outbound traffic involving the extracted IP addresses.) Tj
+ET
+0.89 0.91 0.94 RG
+0.5 w
+48. 32. m
+564. 32. l
+S
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.58 0.639 0.722 rg
+48. 20. Td
+(ThreatLens · Case TL-TEST-001 — Defanged Investigation Report \(Inert Artifacts Only\)) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.58 0.639 0.722 rg
+523.3600000000000136 20. Td
+(Page 1 of 2) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 612. 792.]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 1161
+>>
+stream
+0.75 w
+0.89 0.91 0.94 RG
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+48. 744. Td
+(3. Sweep endpoint detection \(EDR\) and file telemetry for the extracted MD5, SHA-1, and SHA-256 digests to identify) Tj
+T* (affected hosts.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+48. 713. Td
+(4. Review mail gateway logs to identify additional recipients or messages associated with the extracted email addresses.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+48. 695. Td
+(5. Validate each extracted indicator against internal allowlists and threat intelligence feeds prior to enforcing permanent) Tj
+T* (blocks.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+48. 664. Td
+(6. Preserve the original unmodified investigation logs alongside this defanged report for case documentation and handoff.) Tj
+ET
+0.89 0.91 0.94 RG
+0.5 w
+48. 32. m
+564. 32. l
+S
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.58 0.639 0.722 rg
+48. 20. Td
+(ThreatLens · Case TL-TEST-001 — Defanged Investigation Report \(Inert Artifacts Only\)) Tj
+ET
+BT
+/F1 8 Tf
+9.1999999999999993 TL
+0.58 0.639 0.722 rg
+523.3600000000000136 20. Td
+(Page 2 of 2) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261214195001-05'00')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000010549 00000 n 
+0000012374 00000 n 
+0000000015 00000 n 
+0000000120 00000 n 
+0000009231 00000 n 
+0000009336 00000 n 
+0000010612 00000 n 
+0000010737 00000 n 
+0000010867 00000 n 
+0000011000 00000 n 
+0000011138 00000 n 
+0000011262 00000 n 
+0000011391 00000 n 
+0000011523 00000 n 
+0000011659 00000 n 
+0000011787 00000 n 
+0000011914 00000 n 
+0000012043 00000 n 
+0000012176 00000 n 
+0000012278 00000 n 
+0000012624 00000 n 
+0000012710 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <B12DE771A4B322D89C78DF3F52C232E8> <B12DE771A4B322D89C78DF3F52C232E8> ]
+>>
+startxref
+12814
+%%EOF
